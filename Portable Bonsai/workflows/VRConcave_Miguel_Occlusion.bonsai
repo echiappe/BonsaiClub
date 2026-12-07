@@ -63,13 +63,11 @@
                 </Edges>
               </Workflow>
             </Expression>
-            <Expression xsi:type="Disable">
-              <Builder xsi:type="ExternalizedMapping">
-                <Property Name="LowResCam" />
-                <Property Name="LowResConfig" />
-                <Property Name="HighResCam" />
-                <Property Name="HighResConfig" />
-              </Builder>
+            <Expression xsi:type="ExternalizedMapping">
+              <Property Name="LowResCam" />
+              <Property Name="LowResConfig" />
+              <Property Name="HighResCam" />
+              <Property Name="HighResConfig" />
             </Expression>
             <Expression xsi:type="GroupWorkflow">
               <Name>Cameras</Name>
@@ -560,7 +558,7 @@
                         </Expression>
                         <Expression xsi:type="GreaterThanOrEqual">
                           <Operand xsi:type="DoubleProperty">
-                            <Value>1530</Value>
+                            <Value>300</Value>
                           </Operand>
                         </Expression>
                         <Expression xsi:type="WorkflowOutput" />
@@ -801,7 +799,7 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="DoubleProperty">
-                      <Value>0.24151073396205902</Value>
+                      <Value>0.28452512621879578</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="Extensions\Clamp.bonsai">
@@ -817,7 +815,7 @@ def process(value):
                     <Combinator xsi:type="pal:SetFixedVoltage">
                       <pal:DeviceName>PulsePal</pal:DeviceName>
                       <pal:Channel>2</pal:Channel>
-                      <pal:Voltage>0.24151073396205902</pal:Voltage>
+                      <pal:Voltage>0.28452512621879578</pal:Voltage>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="MemberSelector">
@@ -830,7 +828,7 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="DoubleProperty">
-                      <Value>2.1292581558227539</Value>
+                      <Value>5.6852450370788574</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="Extensions\Clamp.bonsai">
@@ -846,7 +844,7 @@ def process(value):
                     <Combinator xsi:type="pal:SetFixedVoltage">
                       <pal:DeviceName>PulsePal</pal:DeviceName>
                       <pal:Channel>1</pal:Channel>
-                      <pal:Voltage>2.1292581558227539</pal:Voltage>
+                      <pal:Voltage>5.6852450370788574</pal:Voltage>
                     </Combinator>
                   </Expression>
                 </Nodes>
@@ -986,13 +984,134 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:Grayscale" />
                   </Expression>
+                  <Expression xsi:type="Combinator">
+                    <Combinator xsi:type="cv:MaskPolygon">
+                      <cv:Regions>
+                        <cv:ArrayOfPoint>
+                          <cv:Point>
+                            <cv:X>190</cv:X>
+                            <cv:Y>156</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>15</cv:X>
+                            <cv:Y>156</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>15</cv:X>
+                            <cv:Y>8</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>190</cv:X>
+                            <cv:Y>8</cv:Y>
+                          </cv:Point>
+                        </cv:ArrayOfPoint>
+                        <cv:ArrayOfPoint>
+                          <cv:Point>
+                            <cv:X>783</cv:X>
+                            <cv:Y>160</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>935</cv:X>
+                            <cv:Y>160</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>935</cv:X>
+                            <cv:Y>19</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>783</cv:X>
+                            <cv:Y>19</cv:Y>
+                          </cv:Point>
+                        </cv:ArrayOfPoint>
+                        <cv:ArrayOfPoint>
+                          <cv:Point>
+                            <cv:X>134</cv:X>
+                            <cv:Y>756</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>0</cv:X>
+                            <cv:Y>756</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>0</cv:X>
+                            <cv:Y>935</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>134</cv:X>
+                            <cv:Y>935</cv:Y>
+                          </cv:Point>
+                        </cv:ArrayOfPoint>
+                        <cv:ArrayOfPoint>
+                          <cv:Point>
+                            <cv:X>783</cv:X>
+                            <cv:Y>768</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>935</cv:X>
+                            <cv:Y>768</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>935</cv:X>
+                            <cv:Y>935</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>783</cv:X>
+                            <cv:Y>935</cv:Y>
+                          </cv:Point>
+                        </cv:ArrayOfPoint>
+                        <cv:ArrayOfPoint>
+                          <cv:Point>
+                            <cv:X>444</cv:X>
+                            <cv:Y>42</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>535</cv:X>
+                            <cv:Y>42</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>535</cv:X>
+                            <cv:Y>7</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>444</cv:X>
+                            <cv:Y>7</cv:Y>
+                          </cv:Point>
+                        </cv:ArrayOfPoint>
+                        <cv:ArrayOfPoint>
+                          <cv:Point>
+                            <cv:X>0</cv:X>
+                            <cv:Y>0</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>935</cv:X>
+                            <cv:Y>0</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>935</cv:X>
+                            <cv:Y>935</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>0</cv:X>
+                            <cv:Y>935</cv:Y>
+                          </cv:Point>
+                        </cv:ArrayOfPoint>
+                      </cv:Regions>
+                      <cv:MaskType>ToZero</cv:MaskType>
+                      <cv:FillValue>
+                        <cv:Val0>0</cv:Val0>
+                        <cv:Val1>0</cv:Val1>
+                        <cv:Val2>0</cv:Val2>
+                        <cv:Val3>0</cv:Val3>
+                      </cv:FillValue>
+                    </Combinator>
+                  </Expression>
                   <Expression xsi:type="ExternalizedMapping">
                     <Property Name="ThresholdValue" />
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:Threshold">
-                      <cv:ThresholdValue>105</cv:ThresholdValue>
-                      <cv:MaxValue>255</cv:MaxValue>
+                      <cv:ThresholdValue>85</cv:ThresholdValue>
+                      <cv:MaxValue>240</cv:MaxValue>
                       <cv:ThresholdType>BinaryInv</cv:ThresholdType>
                     </Combinator>
                   </Expression>
@@ -1008,7 +1127,7 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                         <cv:X>0</cv:X>
                         <cv:Y>0</cv:Y>
                       </cv:Offset>
-                      <cv:MinArea>50</cv:MinArea>
+                      <cv:MinArea>20</cv:MinArea>
                       <cv:MaxArea>2000</cv:MaxArea>
                     </Combinator>
                   </Expression>
@@ -1121,13 +1240,14 @@ it.Item3 as MajorAxisExtreme2)
                 </Nodes>
                 <Edges>
                   <Edge From="0" To="1" Label="Source1" />
-                  <Edge From="1" To="3" Label="Source1" />
-                  <Edge From="2" To="3" Label="Source2" />
-                  <Edge From="3" To="5" Label="Source1" />
-                  <Edge From="4" To="5" Label="Source2" />
-                  <Edge From="5" To="6" Label="Source1" />
+                  <Edge From="1" To="2" Label="Source1" />
+                  <Edge From="2" To="4" Label="Source1" />
+                  <Edge From="3" To="4" Label="Source2" />
+                  <Edge From="4" To="6" Label="Source1" />
+                  <Edge From="5" To="6" Label="Source2" />
                   <Edge From="6" To="7" Label="Source1" />
                   <Edge From="7" To="8" Label="Source1" />
+                  <Edge From="8" To="9" Label="Source1" />
                 </Edges>
               </Workflow>
             </Expression>
@@ -1751,7 +1871,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="FloatProperty">
-                <Value>20</Value>
+                <Value>30</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="ExternalizedMapping">
@@ -1794,7 +1914,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="FloatProperty">
-                <Value>300</Value>
+                <Value>100</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="ExternalizedMapping">
@@ -1802,7 +1922,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="FloatProperty">
-                <Value>30</Value>
+                <Value>0</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="ExternalizedMapping">
@@ -1810,7 +1930,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="FloatProperty">
-                <Value>1</Value>
+                <Value>0</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="ExternalizedMapping">
@@ -1893,11 +2013,13 @@ def process(value):
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="rx:Concat" />
             </Expression>
-            <Expression xsi:type="Combinator">
-              <Combinator xsi:type="ard:DigitalOutput">
-                <ard:PortName>COM7</ard:PortName>
-                <ard:Pin>3</ard:Pin>
-              </Combinator>
+            <Expression xsi:type="Disable">
+              <Builder xsi:type="Combinator">
+                <Combinator xsi:type="ard:DigitalOutput">
+                  <ard:PortName>COM7</ard:PortName>
+                  <ard:Pin>3</ard:Pin>
+                </Combinator>
+              </Builder>
             </Expression>
             <Expression xsi:type="SubscribeSubject">
               <Name>Draw</Name>
@@ -2250,9 +2372,9 @@ def process(value):
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="BonVision:Primitives.DrawCircle.bonsai">
-                    <Diameter>0.0419146679</Diameter>
-                    <LocationX>-0.08505137</LocationX>
-                    <LocationY>0.1606476</LocationY>
+                    <Diameter>0.0371574461</Diameter>
+                    <LocationX>-0.245789692</LocationX>
+                    <LocationY>0.197012827</LocationY>
                     <Layer>0</Layer>
                     <ColorR>0</ColorR>
                     <ColorG>0</ColorG>
@@ -2554,7 +2676,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="StringProperty">
-                      <Value>20260610M</Value>
+                      <Value>test</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="Combinator">
@@ -2672,7 +2794,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="io:CsvWriter">
-                    <io:FileName>C:\Users\ALBINO\Desktop\20260610M\Occlusion20mms_Track_.csv</io:FileName>
+                    <io:FileName>C:\Users\ALBINO\Desktop\test\Occlusion30mms_Track_.csv</io:FileName>
                     <io:Append>false</io:Append>
                     <io:Overwrite>false</io:Overwrite>
                     <io:Suffix>FileCount</io:Suffix>
@@ -2717,7 +2839,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="io:CsvWriter">
-                    <io:FileName>C:\Users\ALBINO\Desktop\20260610M\Occlusion20mms_VR_.csv</io:FileName>
+                    <io:FileName>C:\Users\ALBINO\Desktop\test\Occlusion30mms_VR_.csv</io:FileName>
                     <io:Append>false</io:Append>
                     <io:Overwrite>false</io:Overwrite>
                     <io:Suffix>FileCount</io:Suffix>
@@ -2776,7 +2898,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:VideoWriter">
-                      <cv:FileName>C:\Users\ALBINO\Desktop\20260610M\Occlusion20mms_CamL_.avi</cv:FileName>
+                      <cv:FileName>C:\Users\ALBINO\Desktop\test\Occlusion30mms_CamL_.avi</cv:FileName>
                       <cv:Suffix>FileCount</cv:Suffix>
                       <cv:Buffered>true</cv:Buffered>
                       <cv:Overwrite>false</cv:Overwrite>
@@ -2823,7 +2945,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:VideoWriter">
-                      <cv:FileName>C:\Users\ALBINO\Desktop\20260610M\Occlusion20mms_CamH_.avi</cv:FileName>
+                      <cv:FileName>C:\Users\ALBINO\Desktop\test\Occlusion30mms_CamH_.avi</cv:FileName>
                       <cv:Suffix>FileCount</cv:Suffix>
                       <cv:Buffered>true</cv:Buffered>
                       <cv:Overwrite>false</cv:Overwrite>

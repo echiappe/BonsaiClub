@@ -10,7 +10,7 @@
     <Nodes>
       <Expression xsi:type="Combinator">
         <Combinator xsi:type="p1:uEyeCapture">
-          <p1:DeviceId>1</p1:DeviceId>
+          <p1:DeviceId>2</p1:DeviceId>
           <p1:ConfigFile>C:\Users\ALBINO\Desktop\HighResCamParams.ini</p1:ConfigFile>
         </Combinator>
       </Expression>
@@ -168,7 +168,7 @@
         <Combinator xsi:type="pal:SetFixedVoltage">
           <pal:DeviceName>PulsePal</pal:DeviceName>
           <pal:Channel>2</pal:Channel>
-          <pal:Voltage>1.1000000238418579</pal:Voltage>
+          <pal:Voltage>1.7000002861022949</pal:Voltage>
         </Combinator>
       </Expression>
       <Expression xsi:type="Combinator">
@@ -257,7 +257,7 @@
         <Combinator xsi:type="pal:SetFixedVoltage">
           <pal:DeviceName>PulsePal</pal:DeviceName>
           <pal:Channel>1</pal:Channel>
-          <pal:Voltage>6.6999959945678711</pal:Voltage>
+          <pal:Voltage>-1.4000000953674316</pal:Voltage>
         </Combinator>
       </Expression>
     </Nodes>
