@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EditorSettings>
+  <WindowState>Normal</WindowState>
+  <EditorTheme>Light</EditorTheme>
+  <AnnotationPanelSize>279</AnnotationPanelSize>
+  <ExplorerSplitterDistance>592</ExplorerSplitterDistance>
+  <DesktopBounds>
+    <X>171</X>
+    <Y>37</Y>
+    <Width>1252</Width>
+    <Height>951</Height>
+  </DesktopBounds>
+  <RecentlyUsedFiles>
+    <RecentlyUsedFile>
+      <Timestamp>2026-11-27T10:54:35.0071896+00:00</Timestamp>
+      <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\VRConcave_Miguel_White.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-11-09T18:56:10.2663141+00:00</Timestamp>
+      <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\VRConcave_Miguel_Occlusion.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-11-09T18:44:17.6985133+00:00</Timestamp>
+      <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\Extensions\HomographyScale.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-08-10T12:58:54.2263272+01:00</Timestamp>
+      <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\VRConcave_CalibrationPulsePalController.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-08-10T12:53:21.4128922+01:00</Timestamp>
+      <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\VRConcave_CalibrationPattern.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-06-08T22:17:52.8562487+01:00</Timestamp>
+      <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\VRConcave_Demo.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-06-08T21:10:59.8910180+01:00</Timestamp>
+      <Name>C:\Users\ALBINO\Desktop\Portable Bonsai\workflows\Demo.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-06-08T20:18:52.4531783+01:00</Timestamp>
+      <Name>C:\Users\ALBINO\Desktop\Portable Bonsai\workflows\Rig1_test_optoCL_20022026.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-06-08T20:18:35.2905828+01:00</Timestamp>
+      <Name>C:\Users\ALBINO\Desktop\Portable Bonsai\workflows\TestLED.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-02-11T18:32:55.9066100+00:00</Timestamp>
+      <Name>C:\Users\ALBINO\Desktop\Portable Bonsai\workflows\DemoVRTest.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-02-10T16:16:15.5278415+00:00</Timestamp>
+      <Name>C:\Users\ALBINO\Desktop\Portable Bonsai\workflows\Extensions\Clamp.bonsai</Name>
+    </RecentlyUsedFile>
+  </RecentlyUsedFiles>
+</EditorSettings>

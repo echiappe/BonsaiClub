@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <id>Rhythm.Net</id>
+    <version>1.5.0</version>
+    <title>Rhythm.NET</title>
+    <authors>Gonçalo Lopes</authors>
+    <owners>Gonçalo Lopes</owners>
+    <licenseUrl>https://bitbucket.org/horizongir/rhythm.net/raw/5e700dfe66d2f5322505bd655df3beb3ee9f3f1c/LICENSE</licenseUrl>
+    <projectUrl>https://bitbucket.org/horizongir/rhythm.net</projectUrl>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <description>A .NET interface for Intan's Rhythm API for electrophysiology recording systems.</description>
+    <releaseNotes>Added support for Open Ephys USB3 boards.</releaseNotes>
+    <copyright>Gonçalo Lopes © 2017</copyright>
+    <tags>Rhythm Open Ephys Electrophysiology</tags>
+    <dependencies />
+  </metadata>
+</package>

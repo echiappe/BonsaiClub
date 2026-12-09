@@ -1,0 +1,1484 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Bonsai.PulsePal</name>
+    </assembly>
+    <members>
+        <member name="T:Bonsai.PulsePal.ChannelTriggers">
+            <summary>
+            Specifies which output channels to start on a soft-trigger command.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.ChannelTriggers.Channel1">
+            <summary>
+            Start stimulation on output channel 1.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.ChannelTriggers.Channel2">
+            <summary>
+            Start stimulation on output channel 2.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.ChannelTriggers.Channel3">
+            <summary>
+            Start stimulation on output channel 3.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.ChannelTriggers.Channel4">
+            <summary>
+            Start stimulation on output channel 4.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.BiphasicConfiguration">
+            <summary>
+            Represents configuration parameters specifying whether the channel
+            will produce either monophasic or biphasic square pulses.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.BiphasicConfiguration.Biphasic">
+            <summary>
+            Gets or sets a value specifying whether to use biphasic or
+            monophasic pulses.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.BiphasicConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.BurstDurationConfiguration">
+            <summary>
+            Represents configuration parameters specifying the duration of a pulse
+            burst when using burst mode.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.BurstDurationConfiguration.BurstDuration">
+            <summary>
+            Gets or sets the duration of a pulse burst, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.BurstDurationConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.ChannelParameterConfiguration">
+            <summary>
+            Provides an abstract base class for configuring Pulse Pal
+            channel parameters.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.ChannelParameterConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <summary>
+            Applies the channel parameter configuration to the specified
+            Pulse Pal device.
+            </summary>
+            <param name="device">The Pulse Pal device to configure.</param>
+        </member>
+        <member name="T:Bonsai.PulsePal.ContinuousLoopConfiguration">
+            <summary>
+            Represents configuration parameters specifying whether to play this output channel
+            pulse train indefinitely when triggered, without needing to be re-triggered.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.ContinuousLoopConfiguration.ContinuousLoop">
+            <summary>
+            Gets or sets a value specifying whether to set the output channel in
+            continuous loop mode.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.ContinuousLoopConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.CustomTrainIdentityConfiguration">
+            <summary>
+            Represents configuration parameters specifying the identity of the custom
+            train used to specify pulse times and voltages on an output channel.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.CustomTrainIdentityConfiguration.CustomTrainIdentity">
+            <summary>
+            Gets or sets a value specifying the identity of the custom pulse train
+            to use on this output channel.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.CustomTrainIdentityConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.CustomTrainLoopConfiguration">
+            <summary>
+            Represents configuration parameters specifying whether the output channel
+            will loop its custom pulse train.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.CustomTrainLoopConfiguration.CustomTrainLoop">
+            <summary>
+            Gets or sets a value specifying whether the output channel
+            will loop its custom pulse train.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.CustomTrainLoopConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.CustomTrainTargetConfiguration">
+            <summary>
+            Represents configuration parameters specifying the interpretation of pulse times
+            in the custom train configured on this output channel.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.CustomTrainTargetConfiguration.CustomTrainTarget">
+            <summary>
+            Gets or sets a value specifying the interpretation of pulse times in the
+            custom pulse train.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.CustomTrainTargetConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.InterBurstIntervalConfiguration">
+            <summary>
+            Represents configuration parameters specifying the duration of the
+            off-time between bursts.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.InterBurstIntervalConfiguration.InterBurstInterval">
+            <summary>
+            Gets or sets the duration of the off-time between bursts, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.InterBurstIntervalConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.InterPhaseIntervalConfiguration">
+            <summary>
+            Represents configuration parameters specifying the interval between the first
+            and second phases of biphasic pulses.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.InterPhaseIntervalConfiguration.InterPhaseInterval">
+            <summary>
+            Gets or sets the interval between the first and second phase of a biphasic pulse,
+            in the range [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.InterPhaseIntervalConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.InterPulseIntervalConfiguration">
+            <summary>
+            Represents configuration parameters specifying the interval between pulses.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.InterPulseIntervalConfiguration.InterPulseInterval">
+            <summary>
+            Gets or sets the interval between pulses, in the range [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.InterPulseIntervalConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.OutputChannelConfiguration">
+            <summary>
+            Represents pulse train configuration parameters for an output channel on a
+            Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.Biphasic">
+            <summary>
+            Gets or sets a value specifying whether to use biphasic or
+            monophasic pulses.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.Phase1Voltage">
+            <summary>
+            Gets or sets the voltage for the first phase of each pulse.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.Phase2Voltage">
+            <summary>
+            Gets or sets the voltage for the second phase of each pulse.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.RestingVoltage">
+            <summary>
+            Gets or sets the resting voltage, in the range [-10, 10] volts.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.PulseTrainDelay">
+            <summary>
+            Gets or sets the delay to start the pulse train, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.Phase1Duration">
+            <summary>
+            Gets or sets the duration of the first phase of the pulse, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.InterPhaseInterval">
+            <summary>
+            Gets or sets the interval between the first and second phase of a biphasic pulse,
+            in the range [0, 3600] seconds.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.Phase2Duration">
+            <summary>
+            Gets or sets the duration of the second phase of the pulse, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.InterPulseInterval">
+            <summary>
+            Gets or sets the interval between pulses, in the range [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.BurstDuration">
+            <summary>
+            Gets or sets the duration of a pulse burst, in the range
+            [0, 3600] seconds. If set to zero, bursts are disabled.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.InterBurstInterval">
+            <summary>
+            Gets or sets the duration of the off-time between bursts, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.PulseTrainDuration">
+            <summary>
+            Gets or sets the duration of the pulse train, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.CustomTrainIdentity">
+            <summary>
+            Gets or sets a value specifying the identity of the custom pulse train
+            to use on this output channel.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.CustomTrainTarget">
+            <summary>
+            Gets or sets a value specifying the interpretation of pulse times in the
+            custom pulse train.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.CustomTrainLoop">
+            <summary>
+            Gets or sets a value specifying whether the output channel
+            will loop its custom pulse train.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.TriggerOnChannel1">
+            <summary>
+            Gets or sets a value specifying whether trigger channel 1 can trigger
+            this output channel.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.TriggerOnChannel2">
+            <summary>
+            Gets or sets a value specifying whether trigger channel 2 can trigger
+            this output channel.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelConfiguration.ContinuousLoop">
+            <summary>
+            Gets or sets a value specifying whether to set the output channel in
+            continuous loop mode.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.OutputChannelConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Bonsai.PulsePal.OutputChannelConfiguration.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.OutputChannelConfigurationCollection">
+            <summary>
+            Represents a collection of output channel configuration objects.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.OutputChannelConfigurationCollection.GetKeyForItem(Bonsai.PulsePal.OutputChannelConfiguration)">
+            <summary>
+            Returns the key for the specified configuration object.
+            </summary>
+            <param name="item">The configuration object from which to extract the key.</param>
+            <returns>The key for the specified configuration object.</returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.OutputChannelParameterConfiguration">
+            <summary>
+            Provides an abstract base class for configuring Pulse Pal
+            output channel parameters.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.OutputChannelParameterConfiguration.Channel">
+            <summary>
+            Gets or sets a value specifying the output channel to configure.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.Phase1DurationConfiguration">
+            <summary>
+            Represents configuration parameters specifying the duration for the first
+            phase of each pulse.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.Phase1DurationConfiguration.Phase1Duration">
+            <summary>
+            Gets or sets the duration of the first phase of the pulse, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.Phase1DurationConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.Phase1VoltageConfiguration">
+            <summary>
+            Represents configuration parameters specifying the voltage for the first
+            phase of each pulse.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.Phase1VoltageConfiguration.Phase1Voltage">
+            <summary>
+            Gets or sets the voltage for the first phase of each pulse.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.Phase1VoltageConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.Phase2DurationConfiguration">
+            <summary>
+            Represents configuration parameters specifying the duration for the second
+            phase of each pulse.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.Phase2DurationConfiguration.Phase2Duration">
+            <summary>
+            Gets or sets the duration of the second phase of the pulse, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.Phase2DurationConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.Phase2VoltageConfiguration">
+            <summary>
+            Represents configuration parameters specifying the voltage for the second
+            phase of each pulse.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.Phase2VoltageConfiguration.Phase2Voltage">
+            <summary>
+            Gets or sets the voltage for the second phase of each pulse.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.Phase2VoltageConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.PulseTrainDelayConfiguration">
+            <summary>
+            Represents configuration parameters specifying the delay between the arrival of
+            a trigger and when the channel begins its pulse train.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.PulseTrainDelayConfiguration.PulseTrainDelay">
+            <summary>
+            Gets or sets the delay to start the pulse train, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulseTrainDelayConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.PulseTrainDurationConfiguration">
+            <summary>
+            Represents configuration parameters specifying the duration of the
+            entire pulse train.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.PulseTrainDurationConfiguration.PulseTrainDuration">
+            <summary>
+            Gets or sets the duration of the pulse train, in the range
+            [0.0001, 3600] seconds.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulseTrainDurationConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.RestingVoltageConfiguration">
+            <summary>
+            Represents configuration parameters specifying the resting voltage on this
+            output channel, i.e. the voltage between phases, pulses and pulse trains.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.RestingVoltageConfiguration.RestingVoltage">
+            <summary>
+            Gets or sets the resting voltage, in the range [-10, 10] volts.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.RestingVoltageConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.TriggerChannelConfiguration">
+            <summary>
+            Represents configuration parameters for a trigger channel on a Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.TriggerChannelConfiguration.TriggerMode">
+            <summary>
+            Gets or sets a value specifying the behavior of the trigger channel.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.TriggerChannelConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="M:Bonsai.PulsePal.TriggerChannelConfiguration.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.TriggerChannelConfigurationCollection">
+            <summary>
+            Represents a collection of trigger channel configuration objects.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.TriggerChannelConfigurationCollection.GetKeyForItem(Bonsai.PulsePal.TriggerChannelConfiguration)">
+            <summary>
+            Returns the key for the specified configuration object.
+            </summary>
+            <param name="item">The configuration object from which to extract the key.</param>
+            <returns>The key for the specified configuration object.</returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.TriggerChannelParameterConfiguration">
+            <summary>
+            Provides an abstract base class for configuring Pulse Pal
+            trigger channel parameters.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.TriggerChannelParameterConfiguration.Channel">
+            <summary>
+            Gets or sets a value specifying the trigger channel to configure.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.TriggerModeConfiguration">
+            <summary>
+            Represents configuration parameters specifying the behavior of a trigger channel.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.TriggerModeConfiguration.TriggerMode">
+            <summary>
+            Gets or sets a value specifying the behavior of a trigger channel.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.TriggerModeConfiguration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.TriggerOnChannel1Configuration">
+            <summary>
+            Represents configuration parameters specifying whether trigger channel 1 can
+            trigger the output channel.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.TriggerOnChannel1Configuration.TriggerOnChannel1">
+            <summary>
+            Gets or sets a value specifying whether trigger channel 1 can trigger
+            this output channel.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.TriggerOnChannel1Configuration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.TriggerOnChannel2Configuration">
+            <summary>
+            Represents configuration parameters specifying whether trigger channel 2 can
+            trigger the output channel.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.TriggerOnChannel2Configuration.TriggerOnChannel2">
+            <summary>
+            Gets or sets a value specifying whether trigger channel 2 can trigger
+            this output channel.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.TriggerOnChannel2Configuration.Configure(Bonsai.PulsePal.PulsePalDevice)">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.ConfigureChannelParameter">
+            <summary>
+            Represents an operator that configures a single channel parameter on a
+            Pulse Pal device.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.ConfigureChannelParameter.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:Bonsai.PulsePal.ConfigureChannelParameter"/> class.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.ConfigureChannelParameter.DeviceName">
+            <summary>
+            Gets or sets the name of the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.ConfigureChannelParameter.Parameter">
+            <summary>
+            Gets or sets the channel parameter to configure.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.ConfigureChannelParameter.Process``1(System.IObservable{``0})">
+            <summary>
+            Configures a single channel parameter on the Pulse Pal device whenever
+            an observable sequence emits a notification.
+            </summary>
+            <typeparam name="TSource">
+            The type of the elements in the <paramref name="source"/> sequence.
+            </typeparam>
+            <param name="source">
+            The sequence containing the notifications used to trigger configuration
+            of the Pulse Pal channel parameter.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of configuring a
+            single channel parameter on the Pulse Pal device whenever the sequence
+            emits a notification.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.ConfigureChannelParameter.Process(System.IObservable{Bonsai.PulsePal.PulsePalDevice})">
+            <summary>
+            Configures a single channel parameter on every Pulse Pal device
+            in the observable sequence.
+            </summary>
+            <param name="source">
+            The sequence of Pulse Pal devices to configure.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of configuring a
+            single channel parameter on each Pulse Pal device.
+            </returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.ConfigureOutputChannel">
+            <summary>
+            Represents an operator that configures output channel parameters on a
+            Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.ConfigureOutputChannel.DeviceName">
+            <summary>
+            Gets or sets the name of the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.ConfigureOutputChannel.Process``1(System.IObservable{``0})">
+            <summary>
+            Configures the output channel parameters on the Pulse Pal device whenever
+            an observable sequence emits a notification.
+            </summary>
+            <typeparam name="TSource">
+            The type of the elements in the <paramref name="source"/> sequence.
+            </typeparam>
+            <param name="source">
+            The sequence containing the notifications used to trigger configuration
+            of the Pulse Pal output channel.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of configuring the
+            output channel parameters on the Pulse Pal device whenever the sequence
+            emits a notification.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.ConfigureOutputChannel.Process(System.IObservable{Bonsai.PulsePal.PulsePalDevice})">
+            <summary>
+            Configures the output channel parameters on every Pulse Pal device
+            in the observable sequence.
+            </summary>
+            <param name="source">
+            The sequence of Pulse Pal devices to configure.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of configuring the
+            output channel parameters on each Pulse Pal device.
+            </returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.ConfigureTriggerChannel">
+            <summary>
+            Represents an operator that configures trigger channel parameters on a Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.ConfigureTriggerChannel.DeviceName">
+            <summary>
+            Gets or sets the name of the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.ConfigureTriggerChannel.Process``1(System.IObservable{``0})">
+            <summary>
+            Configures the trigger channel parameters on the Pulse Pal device whenever
+            an observable sequence emits a notification.
+            </summary>
+            <typeparam name="TSource">
+            The type of the elements in the <paramref name="source"/> sequence.
+            </typeparam>
+            <param name="source">
+            The sequence containing the notifications used to trigger configuration
+            of the Pulse Pal trigger channel.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of configuring the
+            trigger channel parameters on the Pulse Pal device whenever the sequence
+            emits a notification.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.ConfigureTriggerChannel.Process(System.IObservable{Bonsai.PulsePal.PulsePalDevice})">
+            <summary>
+            Configures the trigger channel parameters on every Pulse Pal device
+            in the observable sequence.
+            </summary>
+            <param name="source">
+            The sequence of Pulse Pal devices to configure.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of configuring the
+            trigger channel parameters on each Pulse Pal device.
+            </returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.CreatePulsePal">
+            <summary>
+            Represents an operator that creates and configures a serial connection
+            to a Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.CreatePulsePal.DeviceName">
+            <summary>
+            Gets or sets the name of the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.CreatePulsePal.PortName">
+            <summary>
+            Gets or sets the name of the serial port used to communicate
+            with the Pulse Pal.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.CreatePulsePal.OutputChannels">
+            <summary>
+            Gets the collection of output channels to configure on the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.CreatePulsePal.TriggerChannels">
+            <summary>
+            Gets the collection of trigger channels to configure on the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.CreatePulsePal.Generate">
+            <summary>
+            Generates an observable sequence that contains the serial interface object.
+            </summary>
+            <returns>
+            A sequence containing a single instance of the <see cref="T:Bonsai.PulsePal.PulsePalDevice"/> class
+            representing the serial interface to Pulse Pal.
+            </returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.CustomPulseTrain">
+            <summary>
+            Represents an operator that creates a sequence of custom pulse trains.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.CustomPulseTrain.PulseTrain">
+            <summary>
+            Gets the collection of pulse train onset times and voltages
+            specifying the custom pulse train.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.CustomPulseTrain.Process">
+            <summary>
+            Creates an observable sequence containing a single custom pulse train.
+            </summary>
+            <returns>
+            A sequence containing a single array of pulse onset times and voltages
+            representing the custom pulse train.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.CustomPulseTrain.Process``1(System.IObservable{``0})">
+            <summary>
+            Creates an observable sequence of custom pulse trains where each train
+            is created whenever another sequence emits a notification.
+            </summary>
+            <typeparam name="TSource">
+            The type of the elements in the <paramref name="source"/> sequence.
+            </typeparam>
+            <param name="source">
+            The sequence containing the notifications used for emitting new custom
+            pulse trains.
+            </param>
+            <returns>
+            A sequence containing arrays of pulse onset times and voltages representing
+            the custom pulse trains.
+            </returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.CustomTrainId">
+            <summary>
+            Specifies the identity of custom pulse trains.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.CustomTrainId.None">
+            <summary>
+            No custom train is used.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.CustomTrainId.CustomTrain1">
+            <summary>
+            Use custom train 1.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.CustomTrainId.CustomTrain2">
+            <summary>
+            Use custom train 2.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.CustomTrainTarget">
+            <summary>
+            Specifies the interpretation of pulse times in a custom pulse train.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.CustomTrainTarget.PulseOnset">
+            <summary>
+            Pulse times specify the pulse onset.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.CustomTrainTarget.BurstOnset">
+            <summary>
+            Pulse times specify pulse burst onsets.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.OutputChannel">
+            <summary>
+            Specifies the output channel on a Pulse Pal device.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.OutputChannel.Channel1">
+            <summary>
+            The output channel 1.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.OutputChannel.Channel2">
+            <summary>
+            The output channel 2.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.OutputChannel.Channel3">
+            <summary>
+            The output channel 3.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.OutputChannel.Channel4">
+            <summary>
+            The output channel 4.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.PolymorphicCombinator">
+            <summary>
+            Provides an abstract base class for polymorphic combinators.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.PulseOnset">
+            <summary>
+            Represents an operator that creates a sequence of custom pulse train
+            onset times and voltages.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.PulseOnset.Time">
+            <summary>
+            Gets or sets the pulse onset time, in seconds relative to the
+            start of the pulse.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.PulseOnset.Voltage">
+            <summary>
+            Gets or sets the pulse onset voltage, in volts.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulseOnset.Process">
+            <summary>
+            Creates an observable sequence containing a single pulse train onset
+            configured with the specified time and voltage.
+            </summary>
+            <returns>
+            A sequence containing the created <see cref="T:Bonsai.PulsePal.PulseOnset"/> object.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulseOnset.Process``1(System.IObservable{``0})">
+            <summary>
+            Creates an observable sequence of pulse train onset times and voltages,
+            where each pulse onset is emitted only when an observable sequence
+            emits a notification.
+            </summary>
+            <typeparam name="TSource">
+            The type of the elements in the <paramref name="source"/> sequence.
+            </typeparam>
+            <param name="source">
+            The sequence containing the notifications used for emitting new
+            pulse onset times and voltages.
+            </param>
+            <returns>
+            A sequence containing the created <see cref="T:Bonsai.PulsePal.PulseOnset"/> objects
+            whenever the <paramref name="source"/> emits notifications.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulseOnset.ToString">
+            <inheritdoc/>
+        </member>
+        <member name="T:Bonsai.PulsePal.PulsePalDevice">
+            <summary>
+            Represents a Pulse Pal device.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.#ctor(System.String)">
+            <summary>
+            Initializes a new instance of the <see cref="T:Bonsai.PulsePal.PulsePalDevice"/> class using
+            the specified port name.
+            </summary>
+            <param name="portName">
+            The name of the serial port used to communicate with the Pulse Pal device.
+            </param>
+        </member>
+        <member name="P:Bonsai.PulsePal.PulsePalDevice.FirmwareVersion">
+            <summary>
+            Gets the version of the firmware used by the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.PulsePalDevice.IsOpen">
+            <summary>
+            Gets a value indicating the open or closed status of the <see cref="T:Bonsai.PulsePal.PulsePalDevice"/> object.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.Open(System.Threading.CancellationToken)">
+            <summary>
+            Opens a new serial port connection to the Pulse Pal device.
+            </summary>
+            <param name="cancellationToken">
+            A <see cref="T:System.Threading.CancellationToken"/> which can be used to cancel the operation.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetBiphasic(Bonsai.PulsePal.OutputChannel,System.Boolean)">
+            <summary>
+            Sets the specified output channel to produce either monophasic
+            or biphasic square pulses.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="isBiphasic">
+            <see langword="true"/> to produce biphasic pulses;
+            <see langword="false"/> to produce monophasic pulses.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetPhase1Voltage(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the voltage for the first phase of each pulse on a specified
+            output channel.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="volts">
+            The voltage of the first phase of the pulse, in the range [-10, 10] volts.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetPhase2Voltage(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the voltage for the second phase of each pulse on a specified
+            output channel.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="volts">
+            The voltage of the second phase of the pulse, in the range [-10, 10] volts.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetPhase1Duration(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the duration for the first phase of each pulse on a specified
+            output channel.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="seconds">
+            The duration of the first phase of the pulse, in the range
+            [0.0001, 3600] seconds.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetInterPhaseInterval(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the interval between the first and second phases of biphasic pulses
+            on a specified output channel.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="seconds">
+            The interval between the first and second phase of a biphasic pulse,
+            in the range [0.0001, 3600] seconds.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetPhase2Duration(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the duration for the second phase of each pulse on a specified
+            output channel.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="seconds">
+            The duration of the second phase of the pulse, in the range
+            [0.0001, 3600] seconds.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetInterPulseInterval(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the interval between pulses on a specified output channel.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="seconds">
+            The interval between pulses, in the range [0.0001, 3600] seconds.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetBurstDuration(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the duration of a pulse burst when using burst mode.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="seconds">
+            The duration of a pulse burst, in the range [0.0001, 3600] seconds.
+            Burst mode is automatically disabled if this value is set to zero.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetInterBurstInterval(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the duration of the off-time between bursts.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="seconds">
+            The duration of the off-time between bursts, in the range
+            [0.0001, 3600] seconds.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetPulseTrainDuration(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the duration of the entire pulse train.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="seconds">
+            The duration of the pulse train, in the range [0.0001, 3600] seconds.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetPulseTrainDelay(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets a delay between the arrival of a trigger and when the channel
+            begins its pulse train.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="seconds">
+            The delay to start the pulse train, in the range [0.0001, 3600] seconds.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetTriggerOnChannel1(Bonsai.PulsePal.OutputChannel,System.Boolean)">
+            <summary>
+            Links or unlinks an output channel to trigger channel 1.
+            </summary>
+            <param name="channel">The output channel to link or unlink.</param>
+            <param name="enabled">
+            <see langword="true"/> if trigger channel 1 can trigger this output channel;
+            <see langword="false"/> otherwise.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetTriggerOnChannel2(Bonsai.PulsePal.OutputChannel,System.Boolean)">
+            <summary>
+            Links or unlinks an output channel to trigger channel 2.
+            </summary>
+            <param name="channel">The output channel to link or unlink.</param>
+            <param name="enabled">
+            <see langword="true"/> if trigger channel 2 can trigger this output channel;
+            <see langword="false"/> otherwise.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetCustomTrainIdentity(Bonsai.PulsePal.OutputChannel,Bonsai.PulsePal.CustomTrainId)">
+            <summary>
+            Sets the identity of the custom train used to specify pulse times and
+            voltages on an output channel.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="trainId">
+            The identity of the custom pulse train to use on the specified
+            output channel.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetCustomTrainTarget(Bonsai.PulsePal.OutputChannel,Bonsai.PulsePal.CustomTrainTarget)">
+            <summary>
+            Sets the interpretation of pulse times in the custom train configured
+            on the specified output channel.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="target">
+            The interpretation of pulse times in the custom pulse train.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetCustomTrainLoop(Bonsai.PulsePal.OutputChannel,System.Boolean)">
+            <summary>
+            Sets an output channel to loop its custom pulse train.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="loop">
+            <see langword="true"/> if the output channel should loop its custom pulse train
+            for the duration specified by <see cref="M:Bonsai.PulsePal.PulsePalDevice.SetPulseTrainDuration(Bonsai.PulsePal.OutputChannel,System.Double)"/>; otherwise,
+            the pulse train ends after its final pulse.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetRestingVoltage(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets the resting voltage on a specified output channel, i.e. the voltage
+            between phases, pulses and pulse trains.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="volts">
+            The resting voltage, in the range [-10, 10] volts.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetTriggerMode(Bonsai.PulsePal.TriggerChannel,Bonsai.PulsePal.TriggerMode)">
+            <summary>
+            Sets the behavior of a trigger channel.
+            </summary>
+            <param name="channel">The trigger channel to configure.</param>
+            <param name="triggerMode">Specifies the behavior of the trigger channel.</param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SendCustomPulseTrain(Bonsai.PulsePal.CustomTrainId,System.Double[],System.Double[])">
+            <summary>
+            Sends a sequence of onset times and voltages describing a train of pulses.
+            </summary>
+            <param name="id">The identity of the custom pulse train to program.</param>
+            <param name="pulseTimes">
+            The array of pulse onset times, where each time is specified in seconds
+            from the start of the pulse train.
+            </param>
+            <param name="pulseVoltages">
+            The array of pulse voltages, with one voltage per pulse.
+            </param>
+            <exception cref="T:System.ArgumentException">
+            The specified pulse train <paramref name="id"/> is invalid.
+            </exception>
+            <exception cref="T:System.ArgumentNullException">
+            Either <paramref name="pulseTimes"/> or <paramref name="pulseVoltages"/> is
+            <see langword="null"/>.
+            </exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            The maximum length of 1,000 pulses has been exceeded.
+            </exception>
+            <remarks>
+            Pulses that are continuous or overlapping will merge. If an output channel is set
+            to produce biphasic pulses, the voltage specified for each pulse is sign-inverted
+            for the second phase, i.e. if +5 V is used for phase 1, -5 V is used automatically
+            for phase 2.
+            </remarks>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SendCustomPulseTrain(Bonsai.PulsePal.CustomTrainId,Bonsai.PulsePal.PulseOnset[])">
+            <summary>
+            Sends a sequence of onset times and voltages describing a train of pulses.
+            </summary>
+            <param name="id">The identity of the custom pulse train to program.</param>
+            <param name="pulseTrain">
+            The array specifying all pulse onset times and voltages, respectively in
+            seconds and volts.
+            </param>
+            <exception cref="T:System.ArgumentException">
+            The specified pulse train <paramref name="id"/> is invalid.
+            </exception>
+            <exception cref="T:System.ArgumentNullException">
+            <paramref name="pulseTrain"/> is <see langword="null"/>.
+            </exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            The maximum length of 1,000 pulses has been exceeded.
+            </exception>
+            <remarks>
+            Pulses that are continuous or overlapping will merge. If an output channel is set
+            to produce biphasic pulses, the voltage specified for each pulse is sign-inverted
+            for the second phase, i.e. if +5 V is used for phase 1, -5 V is used automatically
+            for phase 2.
+            </remarks>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SendCustomPulseTrain(Bonsai.PulsePal.CustomTrainId,System.Double[0:,0:])">
+            <summary>
+            Sends a sequence of onset times and voltages describing a train of pulses.
+            </summary>
+            <param name="id">The identity of the custom pulse train to program.</param>
+            <param name="pulseTrain">
+            A rectangular array of pulse times and pulse voltages, where the first row
+            represents the vector of pulse onset times in seconds, and the second row
+            the corresponding vector of pulse voltages in volts.
+            </param>
+            <exception cref="T:System.ArgumentException">
+            The specified pulse train <paramref name="id"/> is invalid.-or-
+            <paramref name="pulseTrain"/> does not have exactly two rows.
+            </exception>
+            <exception cref="T:System.ArgumentNullException">
+            <paramref name="pulseTrain"/> is <see langword="null"/>.
+            </exception>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            The maximum length of 1,000 pulses has been exceeded.
+            </exception>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SendCustomWaveform(Bonsai.PulsePal.CustomTrainId,System.Double,System.Double[])">
+            <summary>
+            Sends a sequence of voltages describing a train of continuous monophasic
+            pulses, with periodic onset times.
+            </summary>
+            <param name="id">The identity of the custom pulse train to program.</param>
+            <param name="samplingPeriod">
+            The width of all pulses in the train in the range [0.0001, 3600] seconds.
+            Pulses are continuous.
+            </param>
+            <param name="pulseVoltages">
+            The array of pulse voltages, with one voltage per pulse.
+            </param>
+            <exception cref="T:System.ArgumentOutOfRangeException">
+            <paramref name="samplingPeriod"/> is outside the range [0.0001, 3600]
+            seconds.-or-
+            The maximum length of 1,000 pulses has been exceeded.
+            </exception>
+            <exception cref="T:System.ArgumentNullException">
+            <paramref name="pulseVoltages"/> is <see langword="null"/>.
+            </exception>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.TriggerOutputChannels(Bonsai.PulsePal.ChannelTriggers)">
+            <summary>
+            Begins the stimulation pulse train on the specified output channels.
+            </summary>
+            <param name="channels">
+            Specifies which output channels to start.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.UpdateDisplay(System.String)">
+            <summary>
+            Writes a text string to the Pulse Pal oLED display.
+            </summary>
+            <param name="text">
+            A text string to display on the top row of the oLED display.
+            Text must be less than 17 characters in length.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.UpdateDisplay(System.String,System.String)">
+            <summary>
+            Writes text strings to the Pulse Pal oLED display.
+            </summary>
+            <param name="row1">
+            A text string to display on the top row of the oLED display.
+            Text must be less than 17 characters in length.
+            </param>
+            <param name="row2">
+            An optional text string to display on the bottom row of the oLED display.
+            Text must be less than 17 characters in length.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetFixedVoltage(Bonsai.PulsePal.OutputChannel,System.Double)">
+            <summary>
+            Sets a constant voltage on an output channel.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="volts">
+            The voltage to set on the output channel, in the range [-10, 10] volts.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.AbortPulseTrains">
+            <summary>
+            Terminates all pulse trains currently playing on the device.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetContinuousLoop(Bonsai.PulsePal.OutputChannel,System.Boolean)">
+            <summary>
+            Sets an output channel to play its pulse train indefinitely when triggered,
+            without needing to be re-triggered.
+            </summary>
+            <param name="channel">The output channel to configure.</param>
+            <param name="loop">
+            <see langword="true"/> to set the output channel in continuous loop mode;
+            <see langword="false"/> otherwise.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.SetClientId(System.String)">
+            <summary>
+            Sets a 6-character string to indicate the connected application's name,
+            at the top of the PulsePal's thumb joystick menu tree.
+            </summary>
+            <param name="id">
+            A text string identifying the connected application. The text must be
+            6 or less characters in length.
+            </param>
+        </member>
+        <member name="M:Bonsai.PulsePal.PulsePalDevice.Close">
+            <summary>
+            Closes the port connection, sets the <see cref="P:Bonsai.PulsePal.PulsePalDevice.IsOpen"/>
+            property to <see langword="false"/> and disposes of the
+            internal <see cref="T:System.IO.Ports.SerialPort"/> object.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.SendCustomPulseTrain">
+            <summary>
+            Represents an operator that uploads each custom pulse train in the sequence
+            to the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.SendCustomPulseTrain.DeviceName">
+            <summary>
+            Gets or sets the name of the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.SendCustomPulseTrain.CustomTrainIdentity">
+            <summary>
+            Gets or sets the identity of the custom pulse train to program.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.SendCustomPulseTrain.Process(System.IObservable{Bonsai.PulsePal.PulseOnset[]})">
+            <summary>
+            Uploads each custom pulse train in an observable sequence to the Pulse Pal device,
+            where each pulse train is specified by an array of pulse onset times and voltages.
+            </summary>
+            <param name="source">
+            A sequence of custom pulse trains, where each pulse train is specified by
+            an array of pulse onset times and voltages.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of uploading each
+            custom pulse train in the sequence to the Pulse Pal device.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.SendCustomPulseTrain.Process(System.IObservable{System.Double[0:,0:]})">
+            <summary>
+            Uploads each custom pulse train in an observable sequence to the Pulse Pal device,
+            where each pulse train is specified by a rectangular array of pulse onset
+            times and voltages.
+            </summary>
+            <param name="source">
+            A sequence of custom pulse trains, where each pulse train is specified by
+            a rectangular array of pulse onset times and voltages. The first row of the
+            array represents the vector of pulse onset times in seconds, and the second row
+            the corresponding vector of pulse voltages in volts.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of uploading each
+            custom pulse train in the sequence to the Pulse Pal device.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.SendCustomPulseTrain.Process(System.IObservable{OpenCV.Net.Mat})">
+            <summary>
+            Uploads each custom pulse train in an observable sequence to the Pulse Pal device,
+            where each pulse train is specified by a matrix of pulse onset times and voltages.
+            </summary>
+            <param name="source">
+            A sequence of custom pulse trains, where each pulse train is specified by
+            a matrix of pulse onset times and voltages. The first row of the matrix represents
+            the vector of pulse onset times in seconds, and the second row the corresponding
+            vector of pulse voltages in volts.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of uploading each
+            custom pulse train in the sequence to the Pulse Pal device.
+            </returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.SendCustomWaveform">
+            <summary>
+            Represents an operator that uploads each array of voltages in a sequence to the
+            Pulse Pal device, where each array specifies a custom train of continuous
+            monophasic pulses, with periodic onset times.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.SendCustomWaveform.DeviceName">
+            <summary>
+            Gets or sets the name of the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.SendCustomWaveform.CustomTrainIdentity">
+            <summary>
+            Gets or sets the identity of the custom pulse train to program.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.SendCustomWaveform.SamplingPeriod">
+            <summary>
+            Gets or sets the sample rate, in Hz, used to playback the custom pulse train.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.SendCustomWaveform.Process(System.IObservable{System.Double[]})">
+            <summary>
+            Uploads each array of voltages in an observable sequence to the Pulse Pal
+            device, where each array specifies a custom train of continuous monophasic
+            pulses, with periodic onset times.
+            </summary>
+            <param name="source">
+            A sequence of custom pulse trains, where each pulse train is specified by
+            an array of pulse voltages. The vector of pulse onset times is automatically
+            computed from the specified sample rate.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of uploading each
+            custom pulse train in the sequence to the Pulse Pal device.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.SendCustomWaveform.Process(System.IObservable{OpenCV.Net.Mat})">
+            <summary>
+            Uploads each vector of voltages in an observable sequence to the Pulse Pal
+            device, where each vector specifies a custom train of continuous monophasic
+            pulses, with periodic onset times.
+            </summary>
+            <param name="source">
+            A sequence of custom pulse trains, where each pulse train is specified by
+            a row or column vector of pulse voltages. The vector of pulse onset times is
+            automatically computed from the specified sample rate.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of uploading each
+            custom pulse train in the sequence to the Pulse Pal device.
+            </returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.SetFixedVoltage">
+            <summary>
+            Represents an operator that sets a constant voltage on an output channel.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.SetFixedVoltage.DeviceName">
+            <summary>
+            Gets or sets the name of the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.SetFixedVoltage.Channel">
+            <summary>
+            Gets or sets a value specifying the output channel to set to a fixed voltage.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.SetFixedVoltage.Voltage">
+            <summary>
+            Gets or sets the constant voltage for the output channel.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.SetFixedVoltage.Process``1(System.IObservable{``0})">
+            <summary>
+            Sets a constant voltage on an output channel in the Pulse Pal device whenever
+            an observable sequence emits a notification.
+            </summary>
+            <typeparam name="TSource">
+            The type of the elements in the <paramref name="source"/> sequence.
+            </typeparam>
+            <param name="source">
+            The sequence containing the notifications used to set the fixed voltage
+            on the specified Pulse Pal channel.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of setting a single
+            channel on the Pulse Pal device to a constant voltage whenever the sequence
+            emits a notification.
+            </returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.TriggerChannel">
+            <summary>
+            Specifies the trigger channel on a Pulse Pal device.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.TriggerChannel.Channel1">
+            <summary>
+            The trigger channel 1.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.TriggerChannel.Channel2">
+            <summary>
+            The trigger channel 2.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.TriggerMode">
+            <summary>
+            Specifies the behavior of a trigger channel.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.TriggerMode.Normal">
+            <summary>
+            Rising edge triggers linked channels, and subsequent trigger
+            pulses are ignored.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.TriggerMode.Toggle">
+            <summary>
+            Rising edge triggers linked channels, and subsequent trigger
+            pulses stop linked channels.
+            </summary>
+        </member>
+        <member name="F:Bonsai.PulsePal.TriggerMode.PulseGated">
+            <summary>
+            Rising edge triggers linked channels, and falling edge
+            stops linked channels.
+            </summary>
+        </member>
+        <member name="T:Bonsai.PulsePal.TriggerOutputChannels">
+            <summary>
+            Represents an operator that triggers the specified output channels to
+            begin playing their pulse sequences.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.TriggerOutputChannels.DeviceName">
+            <summary>
+            Gets or sets the name of the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.TriggerOutputChannels.Channels">
+            <summary>
+            Gets or sets a value specifying which output channel triggers to set.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.TriggerOutputChannels.Process``1(System.IObservable{``0})">
+            <summary>
+            Triggers the specified output channels on the Pulse Pal device whenever
+            an observable sequence emits a notification.
+            </summary>
+            <typeparam name="TSource">
+            The type of the elements in the <paramref name="source"/> sequence.
+            </typeparam>
+            <param name="source">
+            The sequence containing the notifications used to trigger the output
+            channels on the Pulse Pal device.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of triggering the
+            specified output channels on the Pulse Pal device whenever the sequence
+            emits a notification.
+            </returns>
+        </member>
+        <member name="T:Bonsai.PulsePal.UpdateDisplay">
+            <summary>
+            Represents an operator that writes a sequence of text strings to the
+            Pulse Pal oLED display.
+            </summary>
+        </member>
+        <member name="P:Bonsai.PulsePal.UpdateDisplay.DeviceName">
+            <summary>
+            Gets or sets the name of the Pulse Pal device.
+            </summary>
+        </member>
+        <member name="M:Bonsai.PulsePal.UpdateDisplay.Process(System.IObservable{System.String})">
+            <summary>
+            Writes an observable sequence of text strings to the Pulse Pal oLED display.
+            </summary>
+            <param name="source">
+            A sequence where each value represents a text string to display on the top
+            row of the oLED display. Text must be less than 17 characters in length.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of writing each text
+            string to the Pulse Pal oLED display.
+            </returns>
+        </member>
+        <member name="M:Bonsai.PulsePal.UpdateDisplay.Process(System.IObservable{System.Tuple{System.String,System.String}})">
+            <summary>
+            Writes an observable sequence of text strings to the Pulse Pal oLED display.
+            </summary>
+            <param name="source">
+            A sequence where each value represents a pair of text strings to display
+            respectively on the top and bottom rows of the oLED display. The text in
+            each row must be less than 17 characters in length.
+            </param>
+            <returns>
+            An observable sequence that is identical to the <paramref name="source"/>
+            sequence but where there is an additional side effect of writing each pair
+            of text strings to the top and bottom rows of the Pulse Pal oLED display.
+            </returns>
+        </member>
+    </members>
+</doc>

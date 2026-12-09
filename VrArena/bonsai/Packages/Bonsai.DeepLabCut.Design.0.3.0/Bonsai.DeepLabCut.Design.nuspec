@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Bonsai.DeepLabCut.Design</id>
+    <version>0.3.0</version>
+    <title>Bonsai - DeepLabCut Design Library</title>
+    <authors>Gonçalo Lopes</authors>
+    <licenseUrl>https://bonsai-rx.org/license</licenseUrl>
+    <projectUrl>https://github.com/bonsai-rx/deeplabcut</projectUrl>
+    <iconUrl>https://github.com/bonsai-rx/deeplabcut/raw/master/icon.png</iconUrl>
+    <description>Bonsai Library containing reactive visualizations for markerless pose estimation using DeepLabCut.</description>
+    <copyright>Copyright © Gonçalo Lopes 2022</copyright>
+    <tags>Bonsai Rx Dlc DeepLabCut Markerless Pose Tracking Visualizers</tags>
+    <dependencies>
+      <group targetFramework=".NETFramework4.7.2">
+        <dependency id="Bonsai.DeepLabCut" version="0.3.0" exclude="Build,Analyzers" />
+        <dependency id="Bonsai.Vision.Design" version="2.6.1" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

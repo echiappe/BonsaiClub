@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Bonsai.Ephys.Design</id>
+    <version>2.5.0</version>
+    <title>Bonsai - Ephys Design Library</title>
+    <authors>Gonçalo Lopes</authors>
+    <owners>Gonçalo Lopes</owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <licenseUrl>https://bonsai-rx.org/license</licenseUrl>
+    <iconUrl>https://bonsai-rx.org/assets/images/bonsai.png</iconUrl>
+    <description>Bonsai Design Library containing editor classes for ephys board configuration.</description>
+    <copyright>Copyright © Gonçalo Lopes 2012-2020</copyright>
+    <tags>Bonsai Rx Rhythm Open Ephys Electrophysiology Editors</tags>
+    <dependencies>
+      <group targetFramework=".NETFramework4.7.2">
+        <dependency id="Bonsai.Ephys" version="2.5.0" exclude="Build,Analyzers" />
+        <dependency id="Bonsai.Design" version="2.5.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "BUfHGFCtkuqxPZ7ePdDyz1UdXPxUfUrDXkWEYxpZOt4wXTTAKYSwEXXv1ef1QPc3cnBco97NrCiPSWBuK3j8sQ==",
+  "success": true,
+  "projectFilePath": "c:\\Users\\ALBINO\\Documents\\GitHub\\BonsaiClub\\VrArena\\Workflow_NewVR\\Extensions.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ALBINO\\.nuget\\packages\\bonsai.core\\2.7.1\\bonsai.core.2.7.1.nupkg.sha512",
+    "C:\\Users\\ALBINO\\.nuget\\packages\\opencv.net\\3.4.1\\opencv.net.3.4.1.nupkg.sha512",
+    "C:\\Users\\ALBINO\\.nuget\\packages\\rx-core\\2.2.5\\rx-core.2.2.5.nupkg.sha512",
+    "C:\\Users\\ALBINO\\.nuget\\packages\\rx-interfaces\\2.2.5\\rx-interfaces.2.2.5.nupkg.sha512",
+    "C:\\Users\\ALBINO\\.nuget\\packages\\rx-linq\\2.2.5\\rx-linq.2.2.5.nupkg.sha512",
+    "C:\\Users\\ALBINO\\.nuget\\packages\\rx-platformservices\\2.2.5\\rx-platformservices.2.2.5.nupkg.sha512"
+  ],
+  "logs": []
+}

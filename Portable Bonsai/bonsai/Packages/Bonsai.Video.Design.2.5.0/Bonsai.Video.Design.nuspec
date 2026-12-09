@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Bonsai.Video.Design</id>
+    <version>2.5.0</version>
+    <title>Bonsai - Video Design Library</title>
+    <authors>Bonsai Foundation</authors>
+    <license type="file">LICENSE</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <icon>icon.png</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://bonsai-rx.org/video</projectUrl>
+    <description>Bonsai Design Library containing visualizer and editor classes for video source types.</description>
+    <copyright>Copyright © Bonsai Foundation CIC and Contributors</copyright>
+    <tags>Bonsai Rx Video DirectShow Editors</tags>
+    <packageTypes>
+      <packageType name="Dependency" />
+      <packageType name="BonsaiLibrary" />
+    </packageTypes>
+    <repository type="git" url="https://github.com/bonsai-rx/video" commit="936ec459f6a992db264dcfa9148307d3cd3965d8" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.6.2">
+        <dependency id="Bonsai.Video" version="2.5.0" exclude="Build,Analyzers" />
+        <dependency id="AForge" version="2.2.5" exclude="Build,Analyzers" />
+        <dependency id="AForge.Video" version="2.2.5" exclude="Build,Analyzers" />
+        <dependency id="AForge.Video.DirectShow" version="2.2.5" exclude="Build,Analyzers" />
+        <dependency id="Bonsai.Core" version="2.4.0" exclude="Build,Analyzers" />
+        <dependency id="Bonsai.Design" version="2.4.0" exclude="Build,Analyzers" />
+        <dependency id="OpenCV.Net" version="3.4.2" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

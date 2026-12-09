@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "restore": {
+    "c:\\Users\\ALBINO\\Documents\\GitHub\\BonsaiClub\\VrArena\\Workflow_NewVR\\Extensions.csproj": {}
+  },
+  "projects": {
+    "c:\\Users\\ALBINO\\Documents\\GitHub\\BonsaiClub\\VrArena\\Workflow_NewVR\\Extensions.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "c:\\Users\\ALBINO\\Documents\\GitHub\\BonsaiClub\\VrArena\\Workflow_NewVR\\Extensions.csproj",
+        "projectName": "Extensions",
+        "projectPath": "c:\\Users\\ALBINO\\Documents\\GitHub\\BonsaiClub\\VrArena\\Workflow_NewVR\\Extensions.csproj",
+        "packagesPath": "C:\\Users\\ALBINO\\.nuget\\packages\\",
+        "outputPath": "c:\\Users\\ALBINO\\Documents\\GitHub\\BonsaiClub\\VrArena\\Workflow_NewVR\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ALBINO\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net472"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {},
+          "https://www.myget.org/F/bonsai-community/api/v3/index.json": {},
+          "https://www.myget.org/F/bonsai/api/v3/index.json": {}
+        },
+        "frameworks": {
+          "net472": {
+            "targetAlias": "net472",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net472": {
+          "targetAlias": "net472",
+          "dependencies": {
+            "Bonsai.Core": {
+              "target": "Package",
+              "version": "[2.7.1, )"
+            },
+            "OpenCV.Net": {
+              "target": "Package",
+              "version": "[3.4.1, )"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\7.0.201\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

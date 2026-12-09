@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2011/08/nuspec.xsd">
+  <metadata>
+    <version>1.0.14</version>
+    <authors>Future Technology Devices International Limited</authors>
+    <owners>Future Technology Devices International Limited</owners>
+    <id>FTD2XX_NET</id>
+    <title>FTD2XX_NET Managed Wrapper</title>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <description>.NET wrapper of the Windows FTD2XX.dll API calls.</description>
+    <summary />
+    <releaseNotes>History:
+1.0.0 - Initial version
+1.0.12 - Included support for the FT232H device.
+1.0.14 - Included Support for the X-Series of devices.</releaseNotes>
+    <copyright>Copyright © 2009-2012 Future Technology Devices International Limited</copyright>
+    <language>en-GB</language>
+  </metadata>
+</package>
