@@ -800,7 +800,7 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="DoubleProperty">
-                      <Value>0.22107279300689697</Value>
+                      <Value>-2.2495477199554443</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="Extensions\Clamp.bonsai">
@@ -816,7 +816,7 @@ def process(value):
                     <Combinator xsi:type="pal:SetFixedVoltage">
                       <pal:DeviceName>PulsePal</pal:DeviceName>
                       <pal:Channel>2</pal:Channel>
-                      <pal:Voltage>0.22107279300689697</pal:Voltage>
+                      <pal:Voltage>-2.2495477199554443</pal:Voltage>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="MemberSelector">
@@ -829,7 +829,7 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="DoubleProperty">
-                      <Value>4.9714784622192383</Value>
+                      <Value>3.0923151969909668</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="Extensions\Clamp.bonsai">
@@ -845,7 +845,7 @@ def process(value):
                     <Combinator xsi:type="pal:SetFixedVoltage">
                       <pal:DeviceName>PulsePal</pal:DeviceName>
                       <pal:Channel>1</pal:Channel>
-                      <pal:Voltage>4.9714784622192383</pal:Voltage>
+                      <pal:Voltage>3.0923151969909668</pal:Voltage>
                     </Combinator>
                   </Expression>
                 </Nodes>
@@ -990,24 +990,6 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                       <cv:Regions>
                         <cv:ArrayOfPoint>
                           <cv:Point>
-                            <cv:X>190</cv:X>
-                            <cv:Y>156</cv:Y>
-                          </cv:Point>
-                          <cv:Point>
-                            <cv:X>15</cv:X>
-                            <cv:Y>156</cv:Y>
-                          </cv:Point>
-                          <cv:Point>
-                            <cv:X>15</cv:X>
-                            <cv:Y>8</cv:Y>
-                          </cv:Point>
-                          <cv:Point>
-                            <cv:X>190</cv:X>
-                            <cv:Y>8</cv:Y>
-                          </cv:Point>
-                        </cv:ArrayOfPoint>
-                        <cv:ArrayOfPoint>
-                          <cv:Point>
                             <cv:X>783</cv:X>
                             <cv:Y>160</cv:Y>
                           </cv:Point>
@@ -1058,24 +1040,6 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                           <cv:Point>
                             <cv:X>783</cv:X>
                             <cv:Y>935</cv:Y>
-                          </cv:Point>
-                        </cv:ArrayOfPoint>
-                        <cv:ArrayOfPoint>
-                          <cv:Point>
-                            <cv:X>444</cv:X>
-                            <cv:Y>42</cv:Y>
-                          </cv:Point>
-                          <cv:Point>
-                            <cv:X>535</cv:X>
-                            <cv:Y>42</cv:Y>
-                          </cv:Point>
-                          <cv:Point>
-                            <cv:X>535</cv:X>
-                            <cv:Y>7</cv:Y>
-                          </cv:Point>
-                          <cv:Point>
-                            <cv:X>444</cv:X>
-                            <cv:Y>7</cv:Y>
                           </cv:Point>
                         </cv:ArrayOfPoint>
                         <cv:ArrayOfPoint>
@@ -1111,7 +1075,7 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:Threshold">
-                      <cv:ThresholdValue>100</cv:ThresholdValue>
+                      <cv:ThresholdValue>70</cv:ThresholdValue>
                       <cv:MaxValue>240</cv:MaxValue>
                       <cv:ThresholdType>BinaryInv</cv:ThresholdType>
                     </Combinator>
@@ -2597,9 +2561,9 @@ def process(value):
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="BonVision:Primitives.DrawCircle.bonsai">
-                    <Diameter>0.0371574461</Diameter>
-                    <LocationX>0.04360959</LocationX>
-                    <LocationY>-0.300401926</LocationY>
+                    <Diameter>0.0370736</Diameter>
+                    <LocationX>-0.26007238</LocationX>
+                    <LocationY>0.164519683</LocationY>
                     <Layer>0</Layer>
                     <ColorR>0</ColorR>
                     <ColorG>0</ColorG>
@@ -2668,9 +2632,9 @@ def process(value):
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="BonVision:Primitives.DrawCircle.bonsai">
-                    <Diameter>0.0893207937</Diameter>
-                    <LocationX>-0.02992226</LocationX>
-                    <LocationY>-0.01356224</LocationY>
+                    <Diameter>0</Diameter>
+                    <LocationX>-0.023648439</LocationX>
+                    <LocationY>-0.0208468121</LocationY>
                     <Layer>0</Layer>
                     <ColorR>1</ColorR>
                     <ColorG>1</ColorG>
