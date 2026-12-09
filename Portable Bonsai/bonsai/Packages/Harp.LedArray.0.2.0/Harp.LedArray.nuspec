@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>Harp.LedArray</id>
+    <version>0.2.0</version>
+    <title>Harp - LedArray</title>
+    <authors>harp-tech</authors>
+    <license type="file">LICENSE</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <icon>icon.png</icon>
+    <projectUrl>https://harp-tech.org/</projectUrl>
+    <description>Bonsai Library containing interfaces for data acquisition and control of Harp LedArray devices.</description>
+    <copyright>Copyright © harp-tech and Contributors 2023</copyright>
+    <tags>Harp LedArray Bonsai Rx</tags>
+    <packageTypes>
+      <packageType name="Dependency" />
+      <packageType name="BonsaiLibrary" />
+    </packageTypes>
+    <repository type="git" url="https://github.com/harp-tech/device.ledarray.git" commit="5a27f3400811af6e25ee8f818926d9f291beaa1a" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.6.2">
+        <dependency id="Bonsai.Harp" version="3.5.0" exclude="Build,Analyzers" />
+      </group>
+      <group targetFramework=".NETStandard2.0">
+        <dependency id="Bonsai.Harp" version="3.5.0" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

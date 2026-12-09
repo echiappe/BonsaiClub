@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<WorkflowBuilder Version="2.9.0"
+<WorkflowBuilder Version="2.9.3"
                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
                  xmlns:pal="clr-namespace:Bonsai.PulsePal;assembly=Bonsai.PulsePal"
                  xmlns:wie="clr-namespace:Bonsai.Windows.Input;assembly=Bonsai.Windows.Input"
@@ -12,7 +12,8 @@
                  xmlns:port="clr-namespace:Bonsai.IO.Ports;assembly=Bonsai.System"
                  xmlns:ipy="clr-namespace:Bonsai.Scripting.IronPython;assembly=Bonsai.Scripting.IronPython"
                  xmlns:scr="clr-namespace:Bonsai.Scripting.Expressions;assembly=Bonsai.Scripting.Expressions"
-                 xmlns:ard="clr-namespace:Bonsai.Arduino;assembly=Bonsai.Arduino"
+                 xmlns:p2="clr-namespace:Harp.LedArray;assembly=Harp.LedArray"
+                 xmlns:harp="clr-namespace:Bonsai.Harp;assembly=Bonsai.Harp"
                  xmlns="https://bonsai-rx.org/2018/workflow">
   <Workflow>
     <Nodes>
@@ -558,7 +559,7 @@
                         </Expression>
                         <Expression xsi:type="GreaterThanOrEqual">
                           <Operand xsi:type="DoubleProperty">
-                            <Value>300</Value>
+                            <Value>2130</Value>
                           </Operand>
                         </Expression>
                         <Expression xsi:type="WorkflowOutput" />
@@ -799,7 +800,7 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="DoubleProperty">
-                      <Value>0.28452512621879578</Value>
+                      <Value>0.22107279300689697</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="Extensions\Clamp.bonsai">
@@ -815,7 +816,7 @@ def process(value):
                     <Combinator xsi:type="pal:SetFixedVoltage">
                       <pal:DeviceName>PulsePal</pal:DeviceName>
                       <pal:Channel>2</pal:Channel>
-                      <pal:Voltage>0.28452512621879578</pal:Voltage>
+                      <pal:Voltage>0.22107279300689697</pal:Voltage>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="MemberSelector">
@@ -828,7 +829,7 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="DoubleProperty">
-                      <Value>5.6852450370788574</Value>
+                      <Value>4.9714784622192383</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="Extensions\Clamp.bonsai">
@@ -844,7 +845,7 @@ def process(value):
                     <Combinator xsi:type="pal:SetFixedVoltage">
                       <pal:DeviceName>PulsePal</pal:DeviceName>
                       <pal:Channel>1</pal:Channel>
-                      <pal:Voltage>5.6852450370788574</pal:Voltage>
+                      <pal:Voltage>4.9714784622192383</pal:Voltage>
                     </Combinator>
                   </Expression>
                 </Nodes>
@@ -1110,7 +1111,7 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:Threshold">
-                      <cv:ThresholdValue>85</cv:ThresholdValue>
+                      <cv:ThresholdValue>100</cv:ThresholdValue>
                       <cv:MaxValue>240</cv:MaxValue>
                       <cv:ThresholdType>BinaryInv</cv:ThresholdType>
                     </Combinator>
@@ -1127,7 +1128,7 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                         <cv:X>0</cv:X>
                         <cv:Y>0</cv:Y>
                       </cv:Offset>
-                      <cv:MinArea>20</cv:MinArea>
+                      <cv:MinArea>10</cv:MinArea>
                       <cv:MaxArea>2000</cv:MaxArea>
                     </Combinator>
                   </Expression>
@@ -1237,6 +1238,9 @@ it.Item3 as MajorAxisExtreme2)
                     </Workflow>
                   </Expression>
                   <Expression xsi:type="WorkflowOutput" />
+                  <Expression xsi:type="rx:PublishSubject">
+                    <Name>CheckThreshold</Name>
+                  </Expression>
                 </Nodes>
                 <Edges>
                   <Edge From="0" To="1" Label="Source1" />
@@ -1244,6 +1248,7 @@ it.Item3 as MajorAxisExtreme2)
                   <Edge From="2" To="4" Label="Source1" />
                   <Edge From="3" To="4" Label="Source2" />
                   <Edge From="4" To="6" Label="Source1" />
+                  <Edge From="4" To="10" Label="Source1" />
                   <Edge From="5" To="6" Label="Source2" />
                   <Edge From="6" To="7" Label="Source1" />
                   <Edge From="7" To="8" Label="Source1" />
@@ -1906,6 +1911,14 @@ def process(value):
                 <Value>0.5</Value>
               </Combinator>
             </Expression>
+            <Expression xsi:type="ExternalizedMapping">
+              <Property Name="Value" DisplayName="OcclusionType" />
+            </Expression>
+            <Expression xsi:type="Combinator">
+              <Combinator xsi:type="IntProperty">
+                <Value>3</Value>
+              </Combinator>
+            </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="rx:Zip" />
             </Expression>
@@ -1914,7 +1927,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="FloatProperty">
-                <Value>100</Value>
+                <Value>300</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="ExternalizedMapping">
@@ -1922,7 +1935,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="FloatProperty">
-                <Value>0</Value>
+                <Value>30</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="ExternalizedMapping">
@@ -1930,7 +1943,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="FloatProperty">
-                <Value>0</Value>
+                <Value>-99</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="ExternalizedMapping">
@@ -1938,7 +1951,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="FloatProperty">
-                <Value>300</Value>
+                <Value>0</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="ExternalizedMapping">
@@ -1947,6 +1960,14 @@ def process(value):
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="FloatProperty">
                 <Value>1</Value>
+              </Combinator>
+            </Expression>
+            <Expression xsi:type="ExternalizedMapping">
+              <Property Name="Value" DisplayName="RedLEDPower" />
+            </Expression>
+            <Expression xsi:type="Combinator">
+              <Combinator xsi:type="IntProperty">
+                <Value>50</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="Combinator">
@@ -1964,11 +1985,13 @@ def process(value):
     Item1.Item4 as MinInBetweenEvent,
     Item1.Item5 as MaxInBetweenEvent,
     Item1.Item6 as Occlusion,
+    Item1.Item7 as OcclusionType,
     Item2.Item2 as Lethargy,
     Item2.Item1 as DelayOcclusion,
     Item2.Item3 as TurnMode,
     Item2.Item4 as DelayTurn,
-    Item2.Item5 as Direction
+    Item2.Item5 as Direction,
+    Item2.Item6 as RedLEDPower
 )</scr:Expression>
             </Expression>
             <Expression xsi:type="Combinator">
@@ -1986,40 +2009,84 @@ def process(value):
               <Selector>RedLED</Selector>
             </Expression>
             <Expression xsi:type="Combinator">
+              <Combinator xsi:type="rx:Take">
+                <rx:Count>5</rx:Count>
+              </Combinator>
+            </Expression>
+            <Expression xsi:type="Combinator">
+              <Combinator xsi:type="rx:Skip">
+                <rx:Count>4</rx:Count>
+              </Combinator>
+            </Expression>
+            <Expression xsi:type="p2:CreateMessage">
+              <harp:MessageType>Write</harp:MessageType>
+              <harp:Payload xsi:type="p2:CreateEnablePowerPayload">
+                <p2:EnablePower>Led0On</p2:EnablePower>
+              </harp:Payload>
+            </Expression>
+            <Expression xsi:type="p2:CreateMessage">
+              <harp:MessageType>Write</harp:MessageType>
+              <harp:Payload xsi:type="p2:CreateEnableLedPayload">
+                <p2:EnableLed>Led0On</p2:EnableLed>
+              </harp:Payload>
+            </Expression>
+            <Expression xsi:type="PropertyMapping">
+              <PropertyMappings>
+                <Property Name="Led0Power" />
+              </PropertyMappings>
+            </Expression>
+            <Expression xsi:type="p2:CreateMessage">
+              <harp:MessageType>Write</harp:MessageType>
+              <harp:Payload xsi:type="p2:CreateLed0PowerPayload">
+                <p2:Led0Power>50</p2:Led0Power>
+              </harp:Payload>
+            </Expression>
+            <Expression xsi:type="Combinator">
               <Combinator xsi:type="wie:KeyDown">
                 <wie:Filter>End</wie:Filter>
                 <wie:SuppressRepetitions>false</wie:SuppressRepetitions>
               </Combinator>
             </Expression>
-            <Expression xsi:type="Combinator">
-              <Combinator xsi:type="rx:TakeUntil" />
+            <Expression xsi:type="p2:CreateMessage">
+              <harp:MessageType>Write</harp:MessageType>
+              <harp:Payload xsi:type="p2:CreateEnablePowerPayload">
+                <p2:EnablePower>Led0Off</p2:EnablePower>
+              </harp:Payload>
+            </Expression>
+            <Expression xsi:type="p2:CreateMessage">
+              <harp:MessageType>Write</harp:MessageType>
+              <harp:Payload xsi:type="p2:CreateEnableLedPayload">
+                <p2:EnableLed>Led0Off</p2:EnableLed>
+              </harp:Payload>
             </Expression>
             <Expression xsi:type="SubscribeSubject">
               <Name>End</Name>
             </Expression>
-            <Expression xsi:type="Combinator">
-              <Combinator xsi:type="rx:TakeUntil" />
+            <Expression xsi:type="p2:CreateMessage">
+              <harp:MessageType>Write</harp:MessageType>
+              <harp:Payload xsi:type="p2:CreateEnablePowerPayload">
+                <p2:EnablePower>Led0Off</p2:EnablePower>
+              </harp:Payload>
+            </Expression>
+            <Expression xsi:type="p2:CreateMessage">
+              <harp:MessageType>Write</harp:MessageType>
+              <harp:Payload xsi:type="p2:CreateEnableLedPayload">
+                <p2:EnableLed>Led0Off</p2:EnableLed>
+              </harp:Payload>
             </Expression>
             <Expression xsi:type="Combinator">
-              <Combinator xsi:type="BooleanProperty">
-                <Value>false</Value>
+              <Combinator xsi:type="rx:Merge" />
+            </Expression>
+            <Expression xsi:type="Combinator">
+              <Combinator xsi:type="p2:Device">
+                <harp:OperationMode>Active</harp:OperationMode>
+                <harp:OperationLed>On</harp:OperationLed>
+                <harp:DumpRegisters>true</harp:DumpRegisters>
+                <harp:VisualIndicators>On</harp:VisualIndicators>
+                <harp:Heartbeat>Disabled</harp:Heartbeat>
+                <harp:IgnoreErrors>false</harp:IgnoreErrors>
+                <harp:PortName>COM5</harp:PortName>
               </Combinator>
-            </Expression>
-            <Expression xsi:type="Combinator">
-              <Combinator xsi:type="rx:Take">
-                <rx:Count>1</rx:Count>
-              </Combinator>
-            </Expression>
-            <Expression xsi:type="Combinator">
-              <Combinator xsi:type="rx:Concat" />
-            </Expression>
-            <Expression xsi:type="Disable">
-              <Builder xsi:type="Combinator">
-                <Combinator xsi:type="ard:DigitalOutput">
-                  <ard:PortName>COM7</ard:PortName>
-                  <ard:Pin>3</ard:Pin>
-                </Combinator>
-              </Builder>
             </Expression>
             <Expression xsi:type="SubscribeSubject">
               <Name>Draw</Name>
@@ -2066,6 +2133,79 @@ from OpenCV.Net import Point2f
 from System import Tuple, Convert
 
 # ==========================================
+# PROTOCOL OPTIONS &amp; REFERENCE
+# ==========================================
+#   1. Script Toggle:
+#       USE_OPEN_LOOP:
+#           True  = Simulated protocol target (StimX, StimY, StimOri)
+#           False = Live fly tracking override (FlyCentroid, FlyOrientation)
+#
+#   2. Dynamic Input Parameters (params):
+#       Direction (SIGN):
+#           1     = Counter-clockwise perimeter orbit
+#           -1    = Clockwise perimeter orbit
+#       TurnMode (TURN_MODE):
+#           -99   = No turns (100% straight crossings across center)
+#           0     = 1/3 straight crossing, 1/3 +90 deg turn, 1/3 -90 deg turn
+#           1     = 50% straight crossing, 50% 90 deg turn in SIGN direction
+#           -1    = 50% straight crossing, 50% 90 deg turn opposite to SIGN direction
+#       OcclusionType (OCCLUSION_TYPE):
+#           0     = 50% visible, 50% instant disappearance when target center is within
+#                   OCCLUSION_RADIUS (no central obstacle drawn: ObstacleRadius = 0.0)
+#           1     = 50% visible, 50% white top-layer circular obstacle (ObstacleColor = 1.0)
+#                   after DelayOcclusion; target passes behind it on occluded crossings
+#                   (hidden on non-occluded crossings while target is at edge)
+#           2     = 100% black top-layer circular obstacle (ObstacleColor = 0.0) appears
+#                   after DelayOcclusion and remains visible in the arena center
+#           3     = Occlusion Shuffle (equal 1/3 split per crossing after DelayOcclusion):
+#                   1/3 visible (obstacle off), 1/3 Type 0 (instant blink, obstacle off),
+#                   1/3 Type 1 (white obstacle wipe), selected at perimeter R
+#       RedLEDPower:
+#           0-100 = Manual Red LED intensity (clamped)
+#       Speed:
+#           float = Linear stimulus speed (units/sec)
+#       EdgeRadius (R):
+#           float = Radius of the circular arena perimeter
+#       MinInBetweenEvent / MaxInBetweenEvent:
+#           float = Min/Max time (s) orbiting edge before a crossing event
+#       Occlusion:
+#           float = Duration (s) target center is hidden when crossing center
+#       Lethargy:
+#           float = Initial wait period (s) before movement starts
+#       DelayTurn:
+#           float = Active time (s post-lethargy) before TurnMode is enabled
+#       DelayOcclusion:
+#           float = Active time (s post-lethargy) before occlusion section &amp; obstacles start
+#
+#   3. Output Tuple:
+#       Item1 (float)        = Time
+#       Item2 (Point2f)      = StimPosition (X, Y)
+#       Item3 (float)        = StimOri (radians)
+#       Item4 (float)        = State:
+#           99    = Initialization / Lethargy phase
+#           0     = Orbiting outer perimeter
+#           1     = Moving inward toward arena center
+#           2     = Moving outward toward arena edge
+#       Item5 (float)        = Event:
+#           0     = No crossing active (Lethargy or Perimeter Orbit)
+#           1     = Straight crossing (180 deg), visible
+#           2     = Straight crossing (180 deg), occluded (instant blink)
+#           3     = 90 deg turn matching SIGN, visible
+#           4     = 90 deg turn matching SIGN, occluded (instant blink)
+#           5     = 90 deg turn opposite SIGN, visible
+#           6     = 90 deg turn opposite SIGN, occluded (instant blink)
+#           7     = Straight crossing (180 deg), occluded (white/black obstacle)
+#           8     = 90 deg turn matching SIGN, occluded (white/black obstacle)
+#           9     = 90 deg turn opposite SIGN, occluded (white/black obstacle)
+#       Item6 (float)        = Occluded (target blink flag):
+#           0.0   = Target drawn (visible, or sliding behind top-layer obstacle)
+#           1.0   = Target hidden (instant disappearance in Type 0 or Shuffle-&gt;0)
+#       Item7 (int)          = RedLEDPower (0 - 100)
+#       Rest.Item1 (Point2f) = Obstacle (X = ObstacleRadius, Y = ObstacleColor):
+#           X     = 0.0 (no obstacle) or OCCLUSION_RADIUS (obstacle active)
+#           Y     = 1.0 (White) or 0.0 (Black)
+
+# ==========================================
 # DEMO MODE TOGGLE
 # Set to True to use Open Loop (Simulated Protocol Target)
 # Set to False to use Closed Loop (Live Fly Tracking Override)
@@ -2092,16 +2232,17 @@ steps_taken = 0.0
 target_steps = 0.0
 path_mode = 0       
 is_occlusion_active = False
+active_crossing_occ_type = 0
 current_turn_modifier = 1
-red_led_state = True # Initialize Red LED state
+red_led_power = 0   # Initialize Red LED power (0 - 100)
 
-# Updated signature: Added a 7th float for the Red LED state
-# Time (float), StimPosition (Point2f), StimOri (float), State (float), Event (float), Occluded (float), RedLED (float)
-@returns(Tuple[float, Point2f, float, float, float, float, bool])
+# .NET 8-argument Tuple.Create returns Tuple&lt;T1..T7, Tuple&lt;T8&gt;&gt;
+# Item1..Item7 remain unchanged; Rest.Item1 is Point2f(ObstacleRadius, ObstacleColor)
+@returns(Tuple[float, Point2f, float, float, float, float, int, Tuple[Point2f]])
 def process(value):
     global StimX, StimY, StimOri, state, event
     global current_angle, current_radius, angular_dir, steps_taken, target_steps, path_mode
-    global is_occlusion_active, current_turn_modifier, red_led_state
+    global is_occlusion_active, active_crossing_occ_type, current_turn_modifier, red_led_power
     global USE_OPEN_LOOP
 
     # ---------------------------------------------------------
@@ -2126,7 +2267,8 @@ def process(value):
     DELAY_OCCLUSION_TIME = Convert.ToDouble(params.DelayOcclusion)
     DELAY_TURN_TIME = Convert.ToDouble(params.DelayTurn)
     TURN_MODE = Convert.ToInt32(params.TurnMode)    
-    SIGN = Convert.ToInt32(params.Direction)        
+    SIGN = Convert.ToInt32(params.Direction)
+    OCCLUSION_TYPE = Convert.ToInt32(params.OcclusionType)
 
     # Derived Protocol Constants
     DIST_PER_STEP = SPEED * DT              
@@ -2149,12 +2291,15 @@ def process(value):
         steps_taken = 0.0
         path_mode = 0
         is_occlusion_active = False
+        active_crossing_occ_type = 0
         current_turn_modifier = 1
         
         target_time = random.uniform(MIN_EVENT_TIME, MAX_EVENT_TIME)
         target_steps = target_time / DT
         
         occluded = 0.0
+        obstacle_radius = 0.0
+        obstacle_color = 0.0 if OCCLUSION_TYPE == 2 else 1.0
 
     # ---------------------------------------------------------
     # PHASE 2: Protocol Execution Loop
@@ -2162,6 +2307,7 @@ def process(value):
     else:
         PrevX, PrevY = StimX, StimY 
         distance_to_move = DIST_PER_STEP
+        time_active = Time - LETHARGY_TIME
         
         while distance_to_move &gt; 0.0001: 
             
@@ -2174,9 +2320,9 @@ def process(value):
                 else:
                     current_angle += angular_dir * (dist_to_turn / R)
                     distance_to_move -= dist_to_turn
-                    time_active = Time - LETHARGY_TIME
                     
-                    if time_active &lt; DELAY_TURN_TIME:
+                    # Select crossing trajectory
+                    if time_active &lt; DELAY_TURN_TIME or TURN_MODE == -99:
                         path_mode = 1 
                     else:
                         if TURN_MODE == 0:
@@ -2196,10 +2342,31 @@ def process(value):
                                 path_mode = 2
                                 current_turn_modifier = SIGN * TURN_MODE
                             
+                    # Select occlusion &amp; shuffle type AT PERIMETER (R) before inward movement
                     if time_active &lt; DELAY_OCCLUSION_TIME:
-                        is_occlusion_active = False 
+                        is_occlusion_active = False
+                        active_crossing_occ_type = 0
                     else:
-                        is_occlusion_active = (random.random() &lt; 0.5)
+                        if OCCLUSION_TYPE == 2:
+                            # Black obstacle is permanently present during occlusion section
+                            is_occlusion_active = True
+                            active_crossing_occ_type = 2
+                        elif OCCLUSION_TYPE == 3:
+                            # Equal 1/3 split: Visible vs Type 0 (blink) vs Type 1 (white obstacle)
+                            occ_rand = random.random()
+                            if occ_rand &lt; 0.333333:
+                                is_occlusion_active = False
+                                active_crossing_occ_type = 0
+                            elif occ_rand &lt; 0.666667:
+                                is_occlusion_active = True
+                                active_crossing_occ_type = 0
+                            else:
+                                is_occlusion_active = True
+                                active_crossing_occ_type = 1
+                        else:
+                            # Types 0 and 1: 50% visible, 50% occluded
+                            is_occlusion_active = (random.random() &lt; 0.5)
+                            active_crossing_occ_type = OCCLUSION_TYPE if is_occlusion_active else 0
                         
                     current_radius = R
             
@@ -2254,21 +2421,77 @@ def process(value):
             event = 0
         elif path_mode == 1:
             state = 1 if current_radius &gt;= 0 else 2
-            event = 2 if is_occlusion_active else 1
+            if not is_occlusion_active:
+                event = 1
+            else:
+                event = 2 if active_crossing_occ_type == 0 else 7
         elif path_mode == 2 or path_mode == 3:
             state = 1 if path_mode == 2 else 2
             if current_turn_modifier == SIGN:
-                event = 4 if is_occlusion_active else 3
+                if not is_occlusion_active:
+                    event = 3
+                else:
+                    event = 4 if active_crossing_occ_type == 0 else 8
             else:
-                event = 6 if is_occlusion_active else 5
+                if not is_occlusion_active:
+                    event = 5
+                else:
+                    event = 6 if active_crossing_occ_type == 0 else 9
 
-    # ---------------------------------------------------------
-    # PHASE 3: Occlusion Calculation
-    # ---------------------------------------------------------
-    if is_occlusion_active and abs(current_radius) &lt;= OCCLUSION_RADIUS:
-        occluded = 1.0 
-    else:
-        occluded = 0.0 
+        # ---------------------------------------------------------
+        # PHASE 3: Occlusion &amp; Obstacle Calculation
+        # ---------------------------------------------------------
+        if time_active &lt; DELAY_OCCLUSION_TIME:
+            # Before occlusion section starts: no obstacles, no disappearance
+            occluded = 0.0
+            obstacle_radius = 0.0
+            obstacle_color = 0.0 if OCCLUSION_TYPE == 2 else 1.0
+        else:
+            if OCCLUSION_TYPE == 0:
+                # Instant blink only, never an obstacle
+                obstacle_radius = 0.0
+                obstacle_color = 1.0
+                occluded = 1.0 if (is_occlusion_active and abs(current_radius) &lt;= OCCLUSION_RADIUS) else 0.0
+
+            elif OCCLUSION_TYPE == 1:
+                # White obstacle present during occlusion section; disabled at R during visible crossings
+                obstacle_color = 1.0
+                occluded = 0.0
+                if path_mode == 0 or is_occlusion_active:
+                    obstacle_radius = OCCLUSION_RADIUS
+                else:
+                    obstacle_radius = 0.0
+
+            elif OCCLUSION_TYPE == 2:
+                # Black obstacle continuously visible once occlusion section starts
+                obstacle_color = 0.0
+                obstacle_radius = OCCLUSION_RADIUS
+                occluded = 0.0
+
+            elif OCCLUSION_TYPE == 3:
+                # Shuffle: 1/3 visible, 1/3 blink, 1/3 white obstacle (decided at perimeter R)
+                obstacle_color = 1.0
+                if path_mode == 0:
+                    # Keep white obstacle present while orbiting at perimeter (invisible against white bg)
+                    obstacle_radius = OCCLUSION_RADIUS
+                    occluded = 0.0
+                else:
+                    if is_occlusion_active and active_crossing_occ_type == 1:
+                        # Shuffle picked Type 1 (gradual wipe behind white obstacle)
+                        obstacle_radius = OCCLUSION_RADIUS
+                        occluded = 0.0
+                    elif is_occlusion_active and active_crossing_occ_type == 0:
+                        # Shuffle picked Type 0 (obstacle already removed at R; instant blink at center)
+                        obstacle_radius = 0.0
+                        occluded = 1.0 if abs(current_radius) &lt;= OCCLUSION_RADIUS else 0.0
+                    else:
+                        # Non-occluded crossing (obstacle removed at R)
+                        obstacle_radius = 0.0
+                        occluded = 0.0
+            else:
+                obstacle_radius = 0.0
+                obstacle_color = 1.0
+                occluded = 0.0
 
     # ---------------------------------------------------------
     # PHASE 4: Open Loop vs Closed Loop Selection
@@ -2289,10 +2512,11 @@ def process(value):
     # ---------------------------------------------------------
     # PHASE 5: Red LED Controller
     # ---------------------------------------------------------
-    # Set to always True for now
-    red_led_state = True 
+    # Manual input value: integer between 0 and 100
+    manual_red_led_power = Convert.ToInt32(params.RedLEDPower)
+    red_led_power = max(0, min(100, int(manual_red_led_power)))
 
-    # Return structured tuple
+    # Return structured tuple (Item1..Item7 unchanged; Rest.Item1 = Point2f(ObstacleRadius, ObstacleColor))
     return Tuple.Create(
         float(Time), 
         Point2f(float(final_X), float(final_Y)), 
@@ -2300,7 +2524,8 @@ def process(value):
         float(state), 
         float(event), 
         float(occluded),
-        bool(red_led_state)
+        int(red_led_power),
+        Point2f(float(obstacle_radius), float(obstacle_color))
     )</ipy:Script>
                   </Expression>
                   <Expression xsi:type="scr:ExpressionTransform">
@@ -2373,12 +2598,83 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="BonVision:Primitives.DrawCircle.bonsai">
                     <Diameter>0.0371574461</Diameter>
-                    <LocationX>-0.245789692</LocationX>
-                    <LocationY>0.197012827</LocationY>
+                    <LocationX>0.04360959</LocationX>
+                    <LocationY>-0.300401926</LocationY>
                     <Layer>0</Layer>
                     <ColorR>0</ColorR>
                     <ColorG>0</ColorG>
                     <ColorB>0</ColorB>
+                    <ColorA>1</ColorA>
+                  </Expression>
+                  <Expression xsi:type="MemberSelector">
+                    <Selector>Item1</Selector>
+                  </Expression>
+                  <Expression xsi:type="MemberSelector">
+                    <Selector>Rest</Selector>
+                  </Expression>
+                  <Expression xsi:type="scr:ExpressionTransform">
+                    <scr:Name>Rename Var</scr:Name>
+                    <scr:Expression>new(
+    Item1.X as ObstacleRadius,
+    Item1.Y as ObstacleColour
+)</scr:Expression>
+                  </Expression>
+                  <Expression xsi:type="MemberSelector">
+                    <Selector>ObstacleRadius</Selector>
+                  </Expression>
+                  <Expression xsi:type="SubscribeSubject">
+                    <Name>MM2VR</Name>
+                  </Expression>
+                  <Expression xsi:type="IncludeWorkflow" Path="Extensions\HomographyScale.bonsai" />
+                  <Expression xsi:type="PropertyMapping">
+                    <PropertyMappings>
+                      <Property Name="Diameter" />
+                    </PropertyMappings>
+                  </Expression>
+                  <Expression xsi:type="MemberSelector">
+                    <Selector>ObstacleColour</Selector>
+                  </Expression>
+                  <Expression xsi:type="PropertyMapping">
+                    <PropertyMappings>
+                      <Property Name="ColorR" />
+                      <Property Name="ColorG" />
+                      <Property Name="ColorB" />
+                    </PropertyMappings>
+                  </Expression>
+                  <Expression xsi:type="Combinator">
+                    <Combinator xsi:type="cv:CreatePoint2f">
+                      <cv:X>0</cv:X>
+                      <cv:Y>0</cv:Y>
+                    </Combinator>
+                  </Expression>
+                  <Expression xsi:type="SubscribeSubject">
+                    <Name>MM2VR</Name>
+                  </Expression>
+                  <Expression xsi:type="IncludeWorkflow" Path="Extensions\HomographyTransform.bonsai" />
+                  <Expression xsi:type="MemberSelector">
+                    <Selector>X</Selector>
+                  </Expression>
+                  <Expression xsi:type="PropertyMapping">
+                    <PropertyMappings>
+                      <Property Name="LocationX" />
+                    </PropertyMappings>
+                  </Expression>
+                  <Expression xsi:type="MemberSelector">
+                    <Selector>Y</Selector>
+                  </Expression>
+                  <Expression xsi:type="PropertyMapping">
+                    <PropertyMappings>
+                      <Property Name="LocationY" />
+                    </PropertyMappings>
+                  </Expression>
+                  <Expression xsi:type="IncludeWorkflow" Path="BonVision:Primitives.DrawCircle.bonsai">
+                    <Diameter>0.0893207937</Diameter>
+                    <LocationX>-0.02992226</LocationX>
+                    <LocationY>-0.01356224</LocationY>
+                    <Layer>0</Layer>
+                    <ColorR>1</ColorR>
+                    <ColorG>1</ColorG>
+                    <ColorB>1</ColorB>
                     <ColorA>1</ColorA>
                   </Expression>
                   <Expression xsi:type="Combinator">
@@ -2389,14 +2685,16 @@ def process(value):
                 <Edges>
                   <Edge From="0" To="1" Label="Source1" />
                   <Edge From="0" To="2" Label="Source1" />
+                  <Edge From="0" To="24" Label="Source1" />
                   <Edge From="1" To="23" Label="Source1" />
                   <Edge From="2" To="4" Label="Source1" />
                   <Edge From="3" To="4" Label="Source2" />
                   <Edge From="4" To="5" Label="Source1" />
                   <Edge From="5" To="6" Label="Source1" />
+                  <Edge From="5" To="25" Label="Source1" />
                   <Edge From="6" To="7" Label="Source1" />
                   <Edge From="6" To="19" Label="Source1" />
-                  <Edge From="6" To="24" Label="Source2" />
+                  <Edge From="6" To="41" Label="Source2" />
                   <Edge From="7" To="9" Label="Source1" />
                   <Edge From="8" To="9" Label="Source2" />
                   <Edge From="9" To="10" Label="Source1" />
@@ -2414,8 +2712,28 @@ def process(value):
                   <Edge From="20" To="21" Label="Source1" />
                   <Edge From="21" To="22" Label="Source1" />
                   <Edge From="22" To="23" Label="Source5" />
-                  <Edge From="23" To="24" Label="Source1" />
-                  <Edge From="24" To="25" Label="Source1" />
+                  <Edge From="23" To="41" Label="Source1" />
+                  <Edge From="24" To="40" Label="Source1" />
+                  <Edge From="25" To="26" Label="Source1" />
+                  <Edge From="25" To="33" Label="Source1" />
+                  <Edge From="26" To="27" Label="Source1" />
+                  <Edge From="26" To="31" Label="Source1" />
+                  <Edge From="27" To="29" Label="Source1" />
+                  <Edge From="28" To="29" Label="Source2" />
+                  <Edge From="29" To="30" Label="Source1" />
+                  <Edge From="30" To="40" Label="Source2" />
+                  <Edge From="31" To="32" Label="Source1" />
+                  <Edge From="32" To="40" Label="Source3" />
+                  <Edge From="33" To="35" Label="Source1" />
+                  <Edge From="34" To="35" Label="Source2" />
+                  <Edge From="35" To="36" Label="Source1" />
+                  <Edge From="35" To="38" Label="Source1" />
+                  <Edge From="36" To="37" Label="Source1" />
+                  <Edge From="37" To="40" Label="Source4" />
+                  <Edge From="38" To="39" Label="Source1" />
+                  <Edge From="39" To="40" Label="Source5" />
+                  <Edge From="40" To="41" Label="Source3" />
+                  <Edge From="41" To="42" Label="Source1" />
                 </Edges>
               </Workflow>
             </Expression>
@@ -2574,56 +2892,71 @@ it.Item3.Item2.Time as Time)</scr:Expression>
           </Nodes>
           <Edges>
             <Edge From="0" To="1" Label="Source1" />
-            <Edge From="1" To="12" Label="Source1" />
+            <Edge From="1" To="14" Label="Source1" />
             <Edge From="2" To="3" Label="Source1" />
-            <Edge From="3" To="12" Label="Source2" />
+            <Edge From="3" To="14" Label="Source2" />
             <Edge From="4" To="5" Label="Source1" />
-            <Edge From="5" To="12" Label="Source3" />
+            <Edge From="5" To="14" Label="Source3" />
             <Edge From="6" To="7" Label="Source1" />
-            <Edge From="7" To="12" Label="Source4" />
+            <Edge From="7" To="14" Label="Source4" />
             <Edge From="8" To="9" Label="Source1" />
-            <Edge From="9" To="12" Label="Source5" />
+            <Edge From="9" To="14" Label="Source5" />
             <Edge From="10" To="11" Label="Source1" />
-            <Edge From="11" To="12" Label="Source6" />
-            <Edge From="12" To="24" Label="Source1" />
-            <Edge From="13" To="14" Label="Source1" />
-            <Edge From="14" To="23" Label="Source1" />
+            <Edge From="11" To="14" Label="Source6" />
+            <Edge From="12" To="13" Label="Source1" />
+            <Edge From="13" To="14" Label="Source7" />
+            <Edge From="14" To="28" Label="Source1" />
             <Edge From="15" To="16" Label="Source1" />
-            <Edge From="16" To="23" Label="Source2" />
+            <Edge From="16" To="27" Label="Source1" />
             <Edge From="17" To="18" Label="Source1" />
-            <Edge From="18" To="23" Label="Source3" />
+            <Edge From="18" To="27" Label="Source2" />
             <Edge From="19" To="20" Label="Source1" />
-            <Edge From="20" To="23" Label="Source4" />
+            <Edge From="20" To="27" Label="Source3" />
             <Edge From="21" To="22" Label="Source1" />
-            <Edge From="22" To="23" Label="Source5" />
-            <Edge From="23" To="24" Label="Source2" />
-            <Edge From="24" To="25" Label="Source1" />
+            <Edge From="22" To="27" Label="Source4" />
+            <Edge From="23" To="24" Label="Source1" />
+            <Edge From="24" To="27" Label="Source5" />
             <Edge From="25" To="26" Label="Source1" />
-            <Edge From="26" To="27" Label="Source1" />
+            <Edge From="26" To="27" Label="Source6" />
+            <Edge From="27" To="28" Label="Source2" />
             <Edge From="28" To="29" Label="Source1" />
-            <Edge From="29" To="31" Label="Source1" />
-            <Edge From="30" To="31" Label="Source2" />
-            <Edge From="31" To="33" Label="Source1" />
-            <Edge From="32" To="33" Label="Source2" />
-            <Edge From="33" To="36" Label="Source1" />
+            <Edge From="29" To="30" Label="Source1" />
+            <Edge From="30" To="31" Label="Source1" />
+            <Edge From="32" To="33" Label="Source1" />
+            <Edge From="33" To="34" Label="Source1" />
+            <Edge From="33" To="38" Label="Source1" />
             <Edge From="34" To="35" Label="Source1" />
-            <Edge From="35" To="36" Label="Source2" />
-            <Edge From="36" To="37" Label="Source1" />
-            <Edge From="38" To="39" Label="Source1" />
-            <Edge From="39" To="40" Label="Source1" />
+            <Edge From="35" To="36" Label="Source1" />
+            <Edge From="35" To="37" Label="Source1" />
+            <Edge From="35" To="39" Label="Source1" />
+            <Edge From="36" To="46" Label="Source1" />
+            <Edge From="37" To="46" Label="Source2" />
+            <Edge From="38" To="39" Label="Source2" />
+            <Edge From="39" To="46" Label="Source3" />
+            <Edge From="40" To="41" Label="Source1" />
             <Edge From="40" To="42" Label="Source1" />
-            <Edge From="41" To="42" Label="Source2" />
-            <Edge From="42" To="43" Label="Source1" />
-            <Edge From="42" To="46" Label="Source3" />
-            <Edge From="42" To="47" Label="Source3" />
+            <Edge From="41" To="46" Label="Source4" />
+            <Edge From="42" To="46" Label="Source5" />
             <Edge From="43" To="44" Label="Source1" />
-            <Edge From="44" To="47" Label="Source1" />
-            <Edge From="45" To="46" Label="Source1" />
-            <Edge From="46" To="47" Label="Source2" />
-            <Edge From="47" To="48" Label="Source1" />
-            <Edge From="48" To="50" Label="Source1" />
-            <Edge From="49" To="50" Label="Source2" />
-            <Edge From="50" To="51" Label="Source1" />
+            <Edge From="43" To="45" Label="Source1" />
+            <Edge From="44" To="46" Label="Source6" />
+            <Edge From="45" To="46" Label="Source7" />
+            <Edge From="46" To="47" Label="Source1" />
+            <Edge From="48" To="49" Label="Source1" />
+            <Edge From="49" To="50" Label="Source1" />
+            <Edge From="50" To="52" Label="Source1" />
+            <Edge From="51" To="52" Label="Source2" />
+            <Edge From="52" To="53" Label="Source1" />
+            <Edge From="52" To="56" Label="Source3" />
+            <Edge From="52" To="57" Label="Source3" />
+            <Edge From="53" To="54" Label="Source1" />
+            <Edge From="54" To="57" Label="Source1" />
+            <Edge From="55" To="56" Label="Source1" />
+            <Edge From="56" To="57" Label="Source2" />
+            <Edge From="57" To="58" Label="Source1" />
+            <Edge From="58" To="60" Label="Source1" />
+            <Edge From="59" To="60" Label="Source2" />
+            <Edge From="60" To="61" Label="Source1" />
           </Edges>
         </Workflow>
       </Expression>
@@ -2676,7 +3009,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="StringProperty">
-                      <Value>test</Value>
+                      <Value>test2</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="Combinator">
@@ -2794,7 +3127,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="io:CsvWriter">
-                    <io:FileName>C:\Users\ALBINO\Desktop\test\Occlusion30mms_Track_.csv</io:FileName>
+                    <io:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_Track_.csv</io:FileName>
                     <io:Append>false</io:Append>
                     <io:Overwrite>false</io:Overwrite>
                     <io:Suffix>FileCount</io:Suffix>
@@ -2839,7 +3172,52 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="io:CsvWriter">
-                    <io:FileName>C:\Users\ALBINO\Desktop\test\Occlusion30mms_VR_.csv</io:FileName>
+                    <io:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_VR_.csv</io:FileName>
+                    <io:Append>false</io:Append>
+                    <io:Overwrite>false</io:Overwrite>
+                    <io:Suffix>FileCount</io:Suffix>
+                    <io:IncludeHeader>true</io:IncludeHeader>
+                  </Expression>
+                </Nodes>
+                <Edges>
+                  <Edge From="0" To="6" Label="Source1" />
+                  <Edge From="1" To="3" Label="Source1" />
+                  <Edge From="2" To="3" Label="Source2" />
+                  <Edge From="3" To="4" Label="Source1" />
+                  <Edge From="4" To="5" Label="Source1" />
+                  <Edge From="5" To="6" Label="Source2" />
+                </Edges>
+              </Workflow>
+            </Expression>
+            <Expression xsi:type="GroupWorkflow">
+              <Name>LogParams</Name>
+              <Workflow>
+                <Nodes>
+                  <Expression xsi:type="SubscribeSubject">
+                    <Name>Params</Name>
+                  </Expression>
+                  <Expression xsi:type="SubscribeSubject">
+                    <Name>SessionPath</Name>
+                  </Expression>
+                  <Expression xsi:type="Combinator">
+                    <Combinator xsi:type="StringProperty">
+                      <Value>_Params_.csv</Value>
+                    </Combinator>
+                  </Expression>
+                  <Expression xsi:type="Combinator">
+                    <Combinator xsi:type="rx:Zip" />
+                  </Expression>
+                  <Expression xsi:type="Format">
+                    <Format>{0}{1}</Format>
+                    <Selector>Item1,Item2</Selector>
+                  </Expression>
+                  <Expression xsi:type="PropertyMapping">
+                    <PropertyMappings>
+                      <Property Name="FileName" />
+                    </PropertyMappings>
+                  </Expression>
+                  <Expression xsi:type="io:CsvWriter">
+                    <io:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_Params_.csv</io:FileName>
                     <io:Append>false</io:Append>
                     <io:Overwrite>false</io:Overwrite>
                     <io:Suffix>FileCount</io:Suffix>
@@ -2898,7 +3276,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:VideoWriter">
-                      <cv:FileName>C:\Users\ALBINO\Desktop\test\Occlusion30mms_CamL_.avi</cv:FileName>
+                      <cv:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_CamL_.avi</cv:FileName>
                       <cv:Suffix>FileCount</cv:Suffix>
                       <cv:Buffered>true</cv:Buffered>
                       <cv:Overwrite>false</cv:Overwrite>
@@ -2945,7 +3323,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:VideoWriter">
-                      <cv:FileName>C:\Users\ALBINO\Desktop\test\Occlusion30mms_CamH_.avi</cv:FileName>
+                      <cv:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_CamH_.avi</cv:FileName>
                       <cv:Suffix>FileCount</cv:Suffix>
                       <cv:Buffered>true</cv:Buffered>
                       <cv:Overwrite>false</cv:Overwrite>
@@ -2984,7 +3362,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
           </Nodes>
           <Edges>
             <Edge From="0" To="1" Label="Source1" />
-            <Edge From="4" To="5" Label="Source1" />
+            <Edge From="5" To="6" Label="Source1" />
           </Edges>
         </Workflow>
       </Expression>
@@ -2999,7 +3377,13 @@ it.Item3.Item2.Time as Time)</scr:Expression>
         <Name>ElapsedTime</Name>
       </Expression>
       <Expression xsi:type="SubscribeSubject">
+        <Name>LowResCamera</Name>
+      </Expression>
+      <Expression xsi:type="SubscribeSubject">
         <Name>HighResCamera</Name>
+      </Expression>
+      <Expression xsi:type="SubscribeSubject">
+        <Name>CheckThreshold</Name>
       </Expression>
       <Expression xsi:type="SubscribeSubject">
         <Name>TrackResult</Name>
@@ -3031,13 +3415,13 @@ it.Item3.Item2.Time as Time)</scr:Expression>
     </Nodes>
     <Edges>
       <Edge From="4" To="5" Label="Source1" />
-      <Edge From="8" To="9" Label="Source1" />
       <Edge From="10" To="11" Label="Source1" />
-      <Edge From="10" To="12" Label="Source1" />
-      <Edge From="10" To="13" Label="Source1" />
-      <Edge From="10" To="14" Label="Source1" />
-      <Edge From="10" To="15" Label="Source1" />
-      <Edge From="10" To="16" Label="Source1" />
+      <Edge From="12" To="13" Label="Source1" />
+      <Edge From="12" To="14" Label="Source1" />
+      <Edge From="12" To="15" Label="Source1" />
+      <Edge From="12" To="16" Label="Source1" />
+      <Edge From="12" To="17" Label="Source1" />
+      <Edge From="12" To="18" Label="Source1" />
     </Edges>
   </Workflow>
 </WorkflowBuilder>

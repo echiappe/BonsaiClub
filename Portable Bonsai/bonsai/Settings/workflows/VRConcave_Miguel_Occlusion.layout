@@ -1,27 +1,36 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<VisualizerLayout Version="2.9.0">
+<VisualizerLayout Version="2.9.3">
   <WindowSettings Index="0">
-    <Visible>false</Visible>
-    <Location>
-      <X>156</X>
-      <Y>156</Y>
-    </Location>
-    <Size>
-      <Width>336</Width>
-      <Height>65</Height>
-    </Size>
-    <VisualizerTypeName>Bonsai.Design.ObjectTextVisualizer</VisualizerTypeName>
-    <VisualizerSettings>
-      <ObjectTextVisualizer />
-    </VisualizerSettings>
     <NestedLayout>
-      <WindowSettings Index="11">
+      <WindowSettings Index="3">
         <NestedLayout>
-          <WindowSettings Index="7">
+          <WindowSettings Index="15">
+            <Location>
+              <X>599</X>
+              <Y>460</Y>
+            </Location>
+            <Size>
+              <Width>604</Width>
+              <Height>558</Height>
+            </Size>
+            <VisualizerTypeName>Bonsai.Vision.Design.IplImageVisualizer</VisualizerTypeName>
+            <VisualizerSettings>
+              <IplImageVisualizer />
+            </VisualizerSettings>
+          </WindowSettings>
+        </NestedLayout>
+      </WindowSettings>
+    </NestedLayout>
+  </WindowSettings>
+  <WindowSettings Index="2">
+    <NestedLayout>
+      <WindowSettings Index="53">
+        <NestedLayout>
+          <WindowSettings Index="15">
             <Visible>false</Visible>
             <Location>
-              <X>26</X>
-              <Y>26</Y>
+              <X>238</X>
+              <Y>626</Y>
             </Location>
             <Size>
               <Width>336</Width>
@@ -32,14 +41,59 @@
               <ObjectTextVisualizer />
             </VisualizerSettings>
           </WindowSettings>
-          <WindowSettings Index="9">
+          <WindowSettings Index="18">
             <Visible>false</Visible>
             <Location>
-              <X>1454</X>
-              <Y>382</Y>
+              <X>230</X>
+              <Y>694</Y>
             </Location>
             <Size>
-              <Width>272</Width>
+              <Width>336</Width>
+              <Height>65</Height>
+            </Size>
+            <VisualizerTypeName>Bonsai.Design.ObjectTextVisualizer</VisualizerTypeName>
+            <VisualizerSettings>
+              <ObjectTextVisualizer />
+            </VisualizerSettings>
+          </WindowSettings>
+          <WindowSettings Index="27">
+            <Visible>false</Visible>
+            <Location>
+              <X>323</X>
+              <Y>374</Y>
+            </Location>
+            <Size>
+              <Width>336</Width>
+              <Height>65</Height>
+            </Size>
+            <VisualizerTypeName>Bonsai.Design.ObjectTextVisualizer</VisualizerTypeName>
+            <VisualizerSettings>
+              <ObjectTextVisualizer />
+            </VisualizerSettings>
+          </WindowSettings>
+          <WindowSettings Index="30">
+            <Visible>false</Visible>
+            <Location>
+              <X>318</X>
+              <Y>441</Y>
+            </Location>
+            <Size>
+              <Width>336</Width>
+              <Height>65</Height>
+            </Size>
+            <VisualizerTypeName>Bonsai.Design.ObjectTextVisualizer</VisualizerTypeName>
+            <VisualizerSettings>
+              <ObjectTextVisualizer />
+            </VisualizerSettings>
+          </WindowSettings>
+          <WindowSettings Index="37">
+            <Visible>false</Visible>
+            <Location>
+              <X>156</X>
+              <Y>156</Y>
+            </Location>
+            <Size>
+              <Width>416</Width>
               <Height>279</Height>
             </Size>
             <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
@@ -47,99 +101,12 @@
               <TimeSeriesVisualizer>
                 <Capacity>640</Capacity>
                 <Min>0</Min>
-                <Max>100</Max>
+                <Max>1.1</Max>
                 <AutoScale>true</AutoScale>
               </TimeSeriesVisualizer>
             </VisualizerSettings>
           </WindowSettings>
-        </NestedLayout>
-      </WindowSettings>
-    </NestedLayout>
-  </WindowSettings>
-  <WindowSettings Index="1">
-    <Location>
-      <X>699</X>
-      <Y>417</Y>
-    </Location>
-    <Size>
-      <Width>548</Width>
-      <Height>574</Height>
-    </Size>
-    <VisualizerTypeName>Bonsai.Vision.Design.IplImageVisualizer</VisualizerTypeName>
-    <VisualizerSettings>
-      <IplImageVisualizer />
-    </VisualizerSettings>
-    <NestedLayout>
-      <WindowSettings Index="7">
-        <NestedLayout>
-          <WindowSettings Index="1">
-            <Visible>false</Visible>
-            <Location>
-              <X>234</X>
-              <Y>234</Y>
-            </Location>
-            <Size>
-              <Width>336</Width>
-              <Height>279</Height>
-            </Size>
-            <VisualizerTypeName>Bonsai.Vision.Design.IplImageVisualizer</VisualizerTypeName>
-            <VisualizerSettings>
-              <IplImageVisualizer />
-            </VisualizerSettings>
-          </WindowSettings>
-          <WindowSettings Index="2">
-            <Visible>false</Visible>
-            <Location>
-              <X>349</X>
-              <Y>367</Y>
-            </Location>
-            <Size>
-              <Width>336</Width>
-              <Height>279</Height>
-            </Size>
-            <VisualizerTypeName>Bonsai.Vision.Design.IplImageVisualizer</VisualizerTypeName>
-            <VisualizerSettings>
-              <IplImageVisualizer />
-            </VisualizerSettings>
-          </WindowSettings>
-          <WindowSettings Index="4">
-            <Location>
-              <X>374</X>
-              <Y>659</Y>
-            </Location>
-            <Size>
-              <Width>333</Width>
-              <Height>317</Height>
-            </Size>
-            <VisualizerTypeName>Bonsai.Vision.Design.IplImageVisualizer</VisualizerTypeName>
-            <VisualizerSettings>
-              <IplImageVisualizer />
-            </VisualizerSettings>
-          </WindowSettings>
-          <WindowSettings Index="6">
-            <Visible>false</Visible>
-            <Location>
-              <X>103</X>
-              <Y>355</Y>
-            </Location>
-            <Size>
-              <Width>322</Width>
-              <Height>305</Height>
-            </Size>
-            <VisualizerTypeName>Bonsai.Vision.Design.ContoursVisualizer</VisualizerTypeName>
-            <VisualizerSettings>
-              <ContoursVisualizer />
-            </VisualizerSettings>
-          </WindowSettings>
-        </NestedLayout>
-      </WindowSettings>
-    </NestedLayout>
-  </WindowSettings>
-  <WindowSettings Index="2">
-    <NestedLayout>
-      <WindowSettings Index="43">
-        <NestedLayout>
-          <WindowSettings Index="15">
+          <WindowSettings Index="39">
             <Visible>false</Visible>
             <Location>
               <X>182</X>
@@ -161,107 +128,15 @@
           </WindowSettings>
         </NestedLayout>
       </WindowSettings>
-      <WindowSettings Index="46">
-        <Visible>false</Visible>
-        <Location>
-          <X>78</X>
-          <Y>78</Y>
-        </Location>
-        <Size>
-          <Width>552</Width>
-          <Height>82</Height>
-        </Size>
-        <VisualizerTypeName>Bonsai.Design.ObjectTextVisualizer</VisualizerTypeName>
-        <VisualizerSettings>
-          <ObjectTextVisualizer />
-        </VisualizerSettings>
-        <NestedLayout>
-          <WindowSettings Index="6">
-            <Visible>false</Visible>
-            <Location>
-              <X>104</X>
-              <Y>104</Y>
-            </Location>
-            <Size>
-              <Width>416</Width>
-              <Height>279</Height>
-            </Size>
-            <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
-            <VisualizerSettings>
-              <TimeSeriesVisualizer>
-                <Capacity>640</Capacity>
-                <Min>0</Min>
-                <Max>1.1</Max>
-                <AutoScale>true</AutoScale>
-              </TimeSeriesVisualizer>
-            </VisualizerSettings>
-          </WindowSettings>
-          <WindowSettings Index="8">
-            <Visible>false</Visible>
-            <Location>
-              <X>130</X>
-              <Y>130</Y>
-            </Location>
-            <Size>
-              <Width>336</Width>
-              <Height>65</Height>
-            </Size>
-            <VisualizerTypeName>Bonsai.Design.ObjectTextVisualizer</VisualizerTypeName>
-            <VisualizerSettings>
-              <ObjectTextVisualizer />
-            </VisualizerSettings>
-          </WindowSettings>
-          <WindowSettings Index="12">
-            <Visible>false</Visible>
-            <Location>
-              <X>105</X>
-              <Y>375</Y>
-            </Location>
-            <Size>
-              <Width>417</Width>
-              <Height>279</Height>
-            </Size>
-            <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
-            <VisualizerSettings>
-              <TimeSeriesVisualizer>
-                <Capacity>640</Capacity>
-                <Min>0</Min>
-                <Max>100</Max>
-                <AutoScale>true</AutoScale>
-              </TimeSeriesVisualizer>
-            </VisualizerSettings>
-          </WindowSettings>
-          <WindowSettings Index="14">
-            <Visible>false</Visible>
-            <Location>
-              <X>156</X>
-              <Y>156</Y>
-            </Location>
-            <Size>
-              <Width>416</Width>
-              <Height>279</Height>
-            </Size>
-            <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
-            <VisualizerSettings>
-              <TimeSeriesVisualizer>
-                <Capacity>640</Capacity>
-                <Min>0</Min>
-                <Max>100</Max>
-                <AutoScale>true</AutoScale>
-              </TimeSeriesVisualizer>
-            </VisualizerSettings>
-          </WindowSettings>
-        </NestedLayout>
-      </WindowSettings>
     </NestedLayout>
   </WindowSettings>
   <WindowSettings Index="6">
     <Location>
-      <X>709</X>
-      <Y>355</Y>
+      <X>598</X>
+      <Y>401</Y>
     </Location>
     <Size>
-      <Width>328</Width>
+      <Width>336</Width>
       <Height>65</Height>
     </Size>
     <VisualizerTypeName>Bonsai.Design.ObjectTextVisualizer</VisualizerTypeName>
@@ -269,14 +144,14 @@
       <ObjectTextVisualizer />
     </VisualizerSettings>
   </WindowSettings>
-  <WindowSettings Index="7">
+  <WindowSettings Index="8">
     <Location>
-      <X>714</X>
-      <Y>65</Y>
+      <X>598</X>
+      <Y>103</Y>
     </Location>
     <Size>
-      <Width>321</Width>
-      <Height>287</Height>
+      <Width>337</Width>
+      <Height>305</Height>
     </Size>
     <VisualizerTypeName>Bonsai.Vision.Design.IplImageVisualizer</VisualizerTypeName>
     <VisualizerSettings>
@@ -285,28 +160,26 @@
   </WindowSettings>
   <WindowSettings Index="9">
     <Location>
-      <X>1240</X>
-      <Y>421</Y>
+      <X>235</X>
+      <Y>670</Y>
     </Location>
     <Size>
-      <Width>229</Width>
-      <Height>239</Height>
+      <Width>374</Width>
+      <Height>349</Height>
     </Size>
-    <VisualizerTypeName>Bonsai.Design.Visualizers.BooleanTimeSeriesVisualizer</VisualizerTypeName>
+    <VisualizerTypeName>Bonsai.Vision.Design.IplImageVisualizer</VisualizerTypeName>
     <VisualizerSettings>
-      <BooleanTimeSeriesVisualizer>
-        <Capacity>640</Capacity>
-      </BooleanTimeSeriesVisualizer>
+      <IplImageVisualizer />
     </VisualizerSettings>
   </WindowSettings>
   <WindowSettings Index="11">
     <Location>
-      <X>1240</X>
-      <Y>654</Y>
+      <X>1190</X>
+      <Y>690</Y>
     </Location>
     <Size>
-      <Width>227</Width>
-      <Height>249</Height>
+      <Width>202</Width>
+      <Height>328</Height>
     </Size>
     <VisualizerTypeName>Bonsai.Design.Visualizers.BooleanTimeSeriesVisualizer</VisualizerTypeName>
     <VisualizerSettings>
@@ -315,14 +188,33 @@
       </BooleanTimeSeriesVisualizer>
     </VisualizerSettings>
   </WindowSettings>
-  <WindowSettings Index="12">
+  <WindowSettings Index="13">
     <Location>
-      <X>1456</X>
-      <Y>421</Y>
+      <X>1189</X>
+      <Y>460</Y>
     </Location>
     <Size>
-      <Width>271</Width>
-      <Height>240</Height>
+      <Width>202</Width>
+      <Height>237</Height>
+    </Size>
+    <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
+    <VisualizerSettings>
+      <TimeSeriesVisualizer>
+        <Capacity>640</Capacity>
+        <Min>47</Min>
+        <Max>53</Max>
+        <AutoScale>true</AutoScale>
+      </TimeSeriesVisualizer>
+    </VisualizerSettings>
+  </WindowSettings>
+  <WindowSettings Index="14">
+    <Location>
+      <X>1379</X>
+      <Y>689</Y>
+    </Location>
+    <Size>
+      <Width>337</Width>
+      <Height>326</Height>
     </Size>
     <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
     <VisualizerSettings>
@@ -334,14 +226,14 @@
       </TimeSeriesVisualizer>
     </VisualizerSettings>
   </WindowSettings>
-  <WindowSettings Index="13">
+  <WindowSettings Index="15">
     <Location>
-      <X>1457</X>
-      <Y>655</Y>
+      <X>1377</X>
+      <Y>458</Y>
     </Location>
     <Size>
-      <Width>271</Width>
-      <Height>249</Height>
+      <Width>338</Width>
+      <Height>237</Height>
     </Size>
     <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
     <VisualizerSettings>
@@ -353,14 +245,14 @@
       </TimeSeriesVisualizer>
     </VisualizerSettings>
   </WindowSettings>
-  <WindowSettings Index="14">
+  <WindowSettings Index="16">
     <Location>
-      <X>1029</X>
-      <Y>57</Y>
+      <X>922</X>
+      <Y>101</Y>
     </Location>
     <Size>
-      <Width>451</Width>
-      <Height>112</Height>
+      <Width>416</Width>
+      <Height>187</Height>
     </Size>
     <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
     <VisualizerSettings>
@@ -368,45 +260,45 @@
         <Capacity>640</Capacity>
         <Min>0</Min>
         <Max>2.5</Max>
+        <AutoScale>true</AutoScale>
+      </TimeSeriesVisualizer>
+    </VisualizerSettings>
+  </WindowSettings>
+  <WindowSettings Index="17">
+    <Location>
+      <X>1325</X>
+      <Y>101</Y>
+    </Location>
+    <Size>
+      <Width>387</Width>
+      <Height>362</Height>
+    </Size>
+    <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
+    <VisualizerSettings>
+      <TimeSeriesVisualizer>
+        <Capacity>3500</Capacity>
+        <Min>0</Min>
+        <Max>9</Max>
         <AutoScale>false</AutoScale>
       </TimeSeriesVisualizer>
     </VisualizerSettings>
   </WindowSettings>
-  <WindowSettings Index="15">
+  <WindowSettings Index="18">
     <Location>
-      <X>1025</X>
-      <Y>268</Y>
+      <X>923</X>
+      <Y>281</Y>
     </Location>
     <Size>
-      <Width>447</Width>
-      <Height>153</Height>
+      <Width>414</Width>
+      <Height>184</Height>
     </Size>
     <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
     <VisualizerSettings>
       <TimeSeriesVisualizer>
         <Capacity>640</Capacity>
-        <Min>0</Min>
-        <Max>4.5</Max>
-        <AutoScale>false</AutoScale>
-      </TimeSeriesVisualizer>
-    </VisualizerSettings>
-  </WindowSettings>
-  <WindowSettings Index="16">
-    <Location>
-      <X>1025</X>
-      <Y>162</Y>
-    </Location>
-    <Size>
-      <Width>448</Width>
-      <Height>112</Height>
-    </Size>
-    <VisualizerTypeName>Bonsai.Design.Visualizers.TimeSeriesVisualizer</VisualizerTypeName>
-    <VisualizerSettings>
-      <TimeSeriesVisualizer>
-        <Capacity>640</Capacity>
-        <Min>0</Min>
-        <Max>1.1</Max>
-        <AutoScale>false</AutoScale>
+        <Min>-1</Min>
+        <Max>1</Max>
+        <AutoScale>true</AutoScale>
       </TimeSeriesVisualizer>
     </VisualizerSettings>
   </WindowSettings>

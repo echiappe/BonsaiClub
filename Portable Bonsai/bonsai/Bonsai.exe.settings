@@ -1,27 +1,31 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <EditorSettings>
-  <WindowState>Normal</WindowState>
+  <WindowState>Maximized</WindowState>
   <EditorTheme>Light</EditorTheme>
   <AnnotationPanelSize>279</AnnotationPanelSize>
-  <ExplorerSplitterDistance>592</ExplorerSplitterDistance>
+  <ExplorerSplitterDistance>665</ExplorerSplitterDistance>
   <DesktopBounds>
-    <X>171</X>
-    <Y>37</Y>
+    <X>282</X>
+    <Y>147</Y>
     <Width>1252</Width>
     <Height>951</Height>
   </DesktopBounds>
   <RecentlyUsedFiles>
     <RecentlyUsedFile>
-      <Timestamp>2026-11-27T10:54:35.0071896+00:00</Timestamp>
-      <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\VRConcave_Miguel_White.bonsai</Name>
-    </RecentlyUsedFile>
-    <RecentlyUsedFile>
-      <Timestamp>2026-11-09T18:56:10.2663141+00:00</Timestamp>
+      <Timestamp>2026-12-09T14:01:09.4597259+00:00</Timestamp>
       <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\VRConcave_Miguel_Occlusion.bonsai</Name>
     </RecentlyUsedFile>
     <RecentlyUsedFile>
-      <Timestamp>2026-11-09T18:44:17.6985133+00:00</Timestamp>
+      <Timestamp>2026-12-09T12:53:47.3117132+00:00</Timestamp>
       <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\Extensions\HomographyScale.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-12-09T11:13:51.4907022+00:00</Timestamp>
+      <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\Demo_LED.bonsai</Name>
+    </RecentlyUsedFile>
+    <RecentlyUsedFile>
+      <Timestamp>2026-11-27T10:54:35.0071896+00:00</Timestamp>
+      <Name>C:\Users\ALBINO\Documents\GitHub\BonsaiClub\Portable Bonsai\workflows\VRConcave_Miguel_White.bonsai</Name>
     </RecentlyUsedFile>
     <RecentlyUsedFile>
       <Timestamp>2026-08-10T12:58:54.2263272+01:00</Timestamp>
