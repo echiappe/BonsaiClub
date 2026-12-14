@@ -800,7 +800,7 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="DoubleProperty">
-                      <Value>-2.2495477199554443</Value>
+                      <Value>0.057837851345539093</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="Extensions\Clamp.bonsai">
@@ -816,7 +816,7 @@ def process(value):
                     <Combinator xsi:type="pal:SetFixedVoltage">
                       <pal:DeviceName>PulsePal</pal:DeviceName>
                       <pal:Channel>2</pal:Channel>
-                      <pal:Voltage>-2.2495477199554443</pal:Voltage>
+                      <pal:Voltage>0.057837851345539093</pal:Voltage>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="MemberSelector">
@@ -829,7 +829,7 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="DoubleProperty">
-                      <Value>3.0923151969909668</Value>
+                      <Value>2.6156027317047119</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="Extensions\Clamp.bonsai">
@@ -845,7 +845,7 @@ def process(value):
                     <Combinator xsi:type="pal:SetFixedVoltage">
                       <pal:DeviceName>PulsePal</pal:DeviceName>
                       <pal:Channel>1</pal:Channel>
-                      <pal:Voltage>3.0923151969909668</pal:Voltage>
+                      <pal:Voltage>2.6156027317047119</pal:Voltage>
                     </Combinator>
                   </Expression>
                 </Nodes>
@@ -990,74 +990,202 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                       <cv:Regions>
                         <cv:ArrayOfPoint>
                           <cv:Point>
-                            <cv:X>783</cv:X>
-                            <cv:Y>160</cv:Y>
+                            <cv:X>866</cv:X>
+                            <cv:Y>578</cv:Y>
                           </cv:Point>
                           <cv:Point>
-                            <cv:X>935</cv:X>
-                            <cv:Y>160</cv:Y>
+                            <cv:X>866</cv:X>
+                            <cv:Y>578</cv:Y>
                           </cv:Point>
                           <cv:Point>
-                            <cv:X>935</cv:X>
-                            <cv:Y>19</cv:Y>
+                            <cv:X>866</cv:X>
+                            <cv:Y>578</cv:Y>
                           </cv:Point>
                           <cv:Point>
-                            <cv:X>783</cv:X>
-                            <cv:Y>19</cv:Y>
-                          </cv:Point>
-                        </cv:ArrayOfPoint>
-                        <cv:ArrayOfPoint>
-                          <cv:Point>
-                            <cv:X>134</cv:X>
-                            <cv:Y>756</cv:Y>
-                          </cv:Point>
-                          <cv:Point>
-                            <cv:X>0</cv:X>
-                            <cv:Y>756</cv:Y>
-                          </cv:Point>
-                          <cv:Point>
-                            <cv:X>0</cv:X>
-                            <cv:Y>935</cv:Y>
-                          </cv:Point>
-                          <cv:Point>
-                            <cv:X>134</cv:X>
-                            <cv:Y>935</cv:Y>
+                            <cv:X>866</cv:X>
+                            <cv:Y>578</cv:Y>
                           </cv:Point>
                         </cv:ArrayOfPoint>
                         <cv:ArrayOfPoint>
                           <cv:Point>
-                            <cv:X>783</cv:X>
+                            <cv:X>887</cv:X>
+                            <cv:Y>431</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>887</cv:X>
+                            <cv:Y>431</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>887</cv:X>
+                            <cv:Y>406</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>887</cv:X>
+                            <cv:Y>406</cv:Y>
+                          </cv:Point>
+                        </cv:ArrayOfPoint>
+                        <cv:ArrayOfPoint>
+                          <cv:Point>
+                            <cv:X>885</cv:X>
+                            <cv:Y>451</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>872</cv:X>
+                            <cv:Y>532</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>860</cv:X>
+                            <cv:Y>596</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>827</cv:X>
+                            <cv:Y>666</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>786</cv:X>
+                            <cv:Y>722</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>735</cv:X>
+                            <cv:Y>775</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>672</cv:X>
+                            <cv:Y>815</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>559</cv:X>
+                            <cv:Y>860</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>484</cv:X>
+                            <cv:Y>852</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>461</cv:X>
+                            <cv:Y>865</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>398</cv:X>
+                            <cv:Y>858</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>328</cv:X>
+                            <cv:Y>838</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>264</cv:X>
+                            <cv:Y>807</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>204</cv:X>
                             <cv:Y>768</cv:Y>
                           </cv:Point>
                           <cv:Point>
-                            <cv:X>935</cv:X>
-                            <cv:Y>768</cv:Y>
+                            <cv:X>148</cv:X>
+                            <cv:Y>709</cv:Y>
                           </cv:Point>
                           <cv:Point>
-                            <cv:X>935</cv:X>
-                            <cv:Y>935</cv:Y>
+                            <cv:X>103</cv:X>
+                            <cv:Y>657</cv:Y>
                           </cv:Point>
                           <cv:Point>
-                            <cv:X>783</cv:X>
-                            <cv:Y>935</cv:Y>
+                            <cv:X>78</cv:X>
+                            <cv:Y>576</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>56</cv:X>
+                            <cv:Y>531</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>44</cv:X>
+                            <cv:Y>460</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>49</cv:X>
+                            <cv:Y>378</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>73</cv:X>
+                            <cv:Y>295</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>105</cv:X>
+                            <cv:Y>232</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>151</cv:X>
+                            <cv:Y>172</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>204</cv:X>
+                            <cv:Y>122</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>266</cv:X>
+                            <cv:Y>82</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>329</cv:X>
+                            <cv:Y>54</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>394</cv:X>
+                            <cv:Y>38</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>470</cv:X>
+                            <cv:Y>32</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>538</cv:X>
+                            <cv:Y>37</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>595</cv:X>
+                            <cv:Y>57</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>673</cv:X>
+                            <cv:Y>85</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>734</cv:X>
+                            <cv:Y>123</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>786</cv:X>
+                            <cv:Y>169</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>835</cv:X>
+                            <cv:Y>232</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>866</cv:X>
+                            <cv:Y>303</cv:Y>
+                          </cv:Point>
+                          <cv:Point>
+                            <cv:X>876</cv:X>
+                            <cv:Y>391</cv:Y>
                           </cv:Point>
                         </cv:ArrayOfPoint>
                         <cv:ArrayOfPoint>
                           <cv:Point>
-                            <cv:X>0</cv:X>
-                            <cv:Y>0</cv:Y>
+                            <cv:X>870</cv:X>
+                            <cv:Y>703</cv:Y>
                           </cv:Point>
                           <cv:Point>
-                            <cv:X>935</cv:X>
-                            <cv:Y>0</cv:Y>
+                            <cv:X>868</cv:X>
+                            <cv:Y>703</cv:Y>
                           </cv:Point>
                           <cv:Point>
-                            <cv:X>935</cv:X>
-                            <cv:Y>935</cv:Y>
+                            <cv:X>868</cv:X>
+                            <cv:Y>702</cv:Y>
                           </cv:Point>
                           <cv:Point>
-                            <cv:X>0</cv:X>
-                            <cv:Y>935</cv:Y>
+                            <cv:X>870</cv:X>
+                            <cv:Y>702</cv:Y>
                           </cv:Point>
                         </cv:ArrayOfPoint>
                       </cv:Regions>
@@ -1075,7 +1203,7 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:Threshold">
-                      <cv:ThresholdValue>70</cv:ThresholdValue>
+                      <cv:ThresholdValue>80</cv:ThresholdValue>
                       <cv:MaxValue>240</cv:MaxValue>
                       <cv:ThresholdType>BinaryInv</cv:ThresholdType>
                     </Combinator>
@@ -1092,7 +1220,7 @@ it.Item4 as ExperimentalTime)</scr:Expression>
                         <cv:X>0</cv:X>
                         <cv:Y>0</cv:Y>
                       </cv:Offset>
-                      <cv:MinArea>10</cv:MinArea>
+                      <cv:MinArea>5</cv:MinArea>
                       <cv:MaxArea>2000</cv:MaxArea>
                     </Combinator>
                   </Expression>
@@ -1931,7 +2059,7 @@ def process(value):
             </Expression>
             <Expression xsi:type="Combinator">
               <Combinator xsi:type="IntProperty">
-                <Value>50</Value>
+                <Value>80</Value>
               </Combinator>
             </Expression>
             <Expression xsi:type="Combinator">
@@ -2002,7 +2130,7 @@ def process(value):
             <Expression xsi:type="p2:CreateMessage">
               <harp:MessageType>Write</harp:MessageType>
               <harp:Payload xsi:type="p2:CreateLed0PowerPayload">
-                <p2:Led0Power>50</p2:Led0Power>
+                <p2:Led0Power>80</p2:Led0Power>
               </harp:Payload>
             </Expression>
             <Expression xsi:type="Combinator">
@@ -2562,8 +2690,8 @@ def process(value):
                   </Expression>
                   <Expression xsi:type="IncludeWorkflow" Path="BonVision:Primitives.DrawCircle.bonsai">
                     <Diameter>0.0370736</Diameter>
-                    <LocationX>-0.26007238</LocationX>
-                    <LocationY>0.164519683</LocationY>
+                    <LocationX>0.007988266</LocationX>
+                    <LocationY>-0.110857986</LocationY>
                     <Layer>0</Layer>
                     <ColorR>0</ColorR>
                     <ColorG>0</ColorG>
@@ -2973,7 +3101,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="StringProperty">
-                      <Value>test2</Value>
+                      <Value>20261214</Value>
                     </Combinator>
                   </Expression>
                   <Expression xsi:type="Combinator">
@@ -3091,7 +3219,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="io:CsvWriter">
-                    <io:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_Track_.csv</io:FileName>
+                    <io:FileName>C:\Users\ALBINO\Desktop\20261214\Occlusion30mms_Track_.csv</io:FileName>
                     <io:Append>false</io:Append>
                     <io:Overwrite>false</io:Overwrite>
                     <io:Suffix>FileCount</io:Suffix>
@@ -3136,7 +3264,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="io:CsvWriter">
-                    <io:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_VR_.csv</io:FileName>
+                    <io:FileName>C:\Users\ALBINO\Desktop\20261214\Occlusion30mms_VR_.csv</io:FileName>
                     <io:Append>false</io:Append>
                     <io:Overwrite>false</io:Overwrite>
                     <io:Suffix>FileCount</io:Suffix>
@@ -3181,7 +3309,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                     </PropertyMappings>
                   </Expression>
                   <Expression xsi:type="io:CsvWriter">
-                    <io:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_Params_.csv</io:FileName>
+                    <io:FileName>C:\Users\ALBINO\Desktop\20261214\Occlusion30mms_Params_.csv</io:FileName>
                     <io:Append>false</io:Append>
                     <io:Overwrite>false</io:Overwrite>
                     <io:Suffix>FileCount</io:Suffix>
@@ -3240,7 +3368,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:VideoWriter">
-                      <cv:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_CamL_.avi</cv:FileName>
+                      <cv:FileName>C:\Users\ALBINO\Desktop\20261214\Occlusion30mms_CamL_.avi</cv:FileName>
                       <cv:Suffix>FileCount</cv:Suffix>
                       <cv:Buffered>true</cv:Buffered>
                       <cv:Overwrite>false</cv:Overwrite>
@@ -3287,7 +3415,7 @@ it.Item3.Item2.Time as Time)</scr:Expression>
                   </Expression>
                   <Expression xsi:type="Combinator">
                     <Combinator xsi:type="cv:VideoWriter">
-                      <cv:FileName>C:\Users\ALBINO\Desktop\test2\Occlusion30mms_CamH_.avi</cv:FileName>
+                      <cv:FileName>C:\Users\ALBINO\Desktop\20261214\Occlusion30mms_CamH_.avi</cv:FileName>
                       <cv:Suffix>FileCount</cv:Suffix>
                       <cv:Buffered>true</cv:Buffered>
                       <cv:Overwrite>false</cv:Overwrite>
